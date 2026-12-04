@@ -1,0 +1,2960 @@
+{
+  "raw_profiles": {
+    "2018": {
+      "rows": 625,
+      "columns": 10,
+      "column_names": [
+        "brand",
+        "brand_short",
+        "product",
+        "product_short",
+        "hex",
+        "H",
+        "S",
+        "V",
+        "L",
+        "group"
+      ],
+      "inferred_dtypes": {
+        "brand": "str",
+        "brand_short": "str",
+        "product": "str",
+        "product_short": "str",
+        "hex": "str",
+        "H": "float64",
+        "S": "float64",
+        "V": "float64",
+        "L": "int64",
+        "group": "int64"
+      },
+      "missing": {
+        "brand": 0,
+        "brand_short": 0,
+        "product": 0,
+        "product_short": 0,
+        "hex": 0,
+        "H": 12,
+        "S": 12,
+        "V": 12,
+        "L": 0,
+        "group": 0
+      },
+      "unique_brands": 36,
+      "brand_product_pairs": 39,
+      "brands": [
+        "Addiction",
+        "Beauty Bakerie",
+        "Bharat & Doris",
+        "Black Opal",
+        "Black Up",
+        "Blue Heaven",
+        "Bobbi Brown",
+        "Colorbar",
+        "Covergirl + Olay",
+        "Dior",
+        "Elsas Pro",
+        "Estée Lauder",
+        "Fenty",
+        "Hegai and Ester",
+        "House of Tara",
+        "IPSA",
+        "Iman",
+        "Kate",
+        "Kuddy",
+        "L'Oréal",
+        "Lakmé",
+        "Lancôme",
+        "Laws of Nature",
+        "Lotus Herbals",
+        "MAC",
+        "Make Up For Ever",
+        "Maybelline",
+        "NARS",
+        "Nykaa",
+        "Olivia",
+        "RMK",
+        "Revlon",
+        "Shiseido",
+        "Shu Uemera",
+        "Trim & Prissy",
+        "bareMinerals"
+      ],
+      "products": [
+        {
+          "brand": "Maybelline",
+          "product": "Fit Me"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "barePRO"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infalliable"
+        },
+        {
+          "brand": "Covergirl + Olay",
+          "product": "Simply Ageless"
+        },
+        {
+          "brand": "Fenty",
+          "product": "PRO FILT'R"
+        },
+        {
+          "brand": "Iman",
+          "product": "Second to None"
+        },
+        {
+          "brand": "Beauty Bakerie",
+          "product": "#1 CAKE MIX"
+        },
+        {
+          "brand": "Black Up",
+          "product": "Matifying Fluid"
+        },
+        {
+          "brand": "Black Opal",
+          "product": "True Color"
+        },
+        {
+          "brand": "Laws of Nature",
+          "product": "Foxy Finish"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Teint Idole"
+        },
+        {
+          "brand": "MAC",
+          "product": "Studio Fix"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Long-Wear"
+        },
+        {
+          "brand": "Make Up For Ever",
+          "product": "Ultra HD"
+        },
+        {
+          "brand": "Hegai and Ester",
+          "product": "Photo Perfect"
+        },
+        {
+          "brand": "House of Tara",
+          "product": "Oil Free"
+        },
+        {
+          "brand": "Trim & Prissy",
+          "product": "Flawless Finish"
+        },
+        {
+          "brand": "Trim & Prissy",
+          "product": "Hi - Def"
+        },
+        {
+          "brand": "Elsas Pro",
+          "product": "Full Coverage"
+        },
+        {
+          "brand": "Kuddy",
+          "product": "Matte Wear"
+        },
+        {
+          "brand": "RMK",
+          "product": "RMK Liquid"
+        },
+        {
+          "brand": "Addiction",
+          "product": "The Foundation"
+        },
+        {
+          "brand": "Shu Uemera",
+          "product": "Petal Skin Fluid"
+        },
+        {
+          "brand": "Shiseido",
+          "product": "Synchro Skin"
+        },
+        {
+          "brand": "Kate",
+          "product": "Secret Skin Maker Zero"
+        },
+        {
+          "brand": "IPSA",
+          "product": "Liquid Foundation"
+        },
+        {
+          "brand": "Dior",
+          "product": "Diorskin Forever"
+        },
+        {
+          "brand": "NARS",
+          "product": "Velvet Matte"
+        },
+        {
+          "brand": "Lakmé",
+          "product": "Invisible Finish"
+        },
+        {
+          "brand": "Colorbar",
+          "product": "Perfect Match"
+        },
+        {
+          "brand": "Bharat & Doris",
+          "product": "Liquid Foundation"
+        },
+        {
+          "brand": "Olivia",
+          "product": "Foundation"
+        },
+        {
+          "brand": "Blue Heaven",
+          "product": "X Factor"
+        },
+        {
+          "brand": "Lotus Herbals",
+          "product": "Make-Up Ecostay"
+        },
+        {
+          "brand": "Nykaa",
+          "product": "SKINgenius"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Fit Me Matte"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "True Match"
+        }
+      ],
+      "exact_duplicate_excess": 4,
+      "exact_duplicate_members": 8
+    },
+    "2021": {
+      "rows": 6816,
+      "columns": 13,
+      "column_names": [
+        "brand",
+        "product",
+        "url",
+        "description",
+        "imgSrc",
+        "imgAlt",
+        "name",
+        "specific",
+        "colorspace",
+        "hex",
+        "hue",
+        "sat",
+        "lightness"
+      ],
+      "inferred_dtypes": {
+        "brand": "str",
+        "product": "str",
+        "url": "str",
+        "description": "str",
+        "imgSrc": "str",
+        "imgAlt": "str",
+        "name": "str",
+        "specific": "str",
+        "colorspace": "str",
+        "hex": "str",
+        "hue": "float64",
+        "sat": "float64",
+        "lightness": "float64"
+      },
+      "missing": {
+        "brand": 0,
+        "product": 0,
+        "url": 0,
+        "description": 0,
+        "imgSrc": 0,
+        "imgAlt": 0,
+        "name": 1861,
+        "specific": 1911,
+        "colorspace": 0,
+        "hex": 0,
+        "hue": 0,
+        "sat": 0,
+        "lightness": 0
+      },
+      "unique_brands": 107,
+      "brand_product_pairs": 328,
+      "brands": [
+        "AMOREPACIFIC",
+        "Almay",
+        "Anastasia Beverly Hills",
+        "Antonym",
+        "Armani Beauty",
+        "Au Naturale",
+        "BECCA Cosmetics",
+        "BLK/OPL",
+        "Beauty Bakerie",
+        "Benefit Cosmetics",
+        "Bite Beauty",
+        "Black Up",
+        "Bobbi Brown",
+        "Burt's Bees",
+        "COOLA",
+        "COVER FX",
+        "Catrice",
+        "Charlotte Tilbury",
+        "Clinique",
+        "ColourPop",
+        "CoverGirl",
+        "Dermablend",
+        "Dior",
+        "Dose Of Colors",
+        "Dr. Dennis Gross Skincare",
+        "Dr. Jart+",
+        "Elcie Cosmetics",
+        "Erborian",
+        "Essence",
+        "Estée Lauder",
+        "Exa",
+        "FENTY BEAUTY by Rihanna",
+        "FLOWER Beauty",
+        "Givenchy",
+        "Gucci",
+        "Guerlain",
+        "HOURGLASS",
+        "HUDA BEAUTY",
+        "Hynt Beauty",
+        "ILIA",
+        "It Cosmetics",
+        "J.Cat Beauty",
+        "Josie Maran",
+        "Jouer Cosmetics",
+        "Juice Beauty",
+        "Juvia's Place",
+        "KEVYN AUCOIN",
+        "KIKO Milano",
+        "KVD Vegan Beauty",
+        "Koh Gen Do",
+        "Kosas",
+        "L'Oréal",
+        "L.A. Girl",
+        "LAWLESS",
+        "LORAC",
+        "La Mer",
+        "Lancôme",
+        "Laura Mercier",
+        "MAC",
+        "MAKE UP FOR EVER",
+        "MILK MAKEUP",
+        "Makeup Revolution",
+        "Marc Jacobs Beauty",
+        "Maybelline",
+        "Milani",
+        "Morphe",
+        "NARS",
+        "NUDESTIX",
+        "NYX Professional Makeup",
+        "Natasha Denona",
+        "Ofra Cosmetics",
+        "Origins",
+        "PAT McGRATH LABS",
+        "Pacifica",
+        "Perricone MD",
+        "Physicians Formula",
+        "Pretty Vulgar",
+        "PÜR",
+        "Rare Beauty by Selena Gomez",
+        "Revlon",
+        "SEPHORA COLLECTION",
+        "SMITH & CULT",
+        "Shiseido",
+        "Smashbox",
+        "TOM FORD",
+        "Tarte",
+        "The Ordinary",
+        "Too Faced",
+        "ULTA",
+        "UOMA Beauty",
+        "Urban Decay Cosmetics",
+        "VDL",
+        "W3LL PEOPLE",
+        "Wander Beauty",
+        "Wet n Wild",
+        "Winky Lux",
+        "Yves Saint Laurent",
+        "ZOEVA",
+        "bareMinerals",
+        "beautyblender",
+        "boscia",
+        "e.l.f. Cosmetics",
+        "florence by mills",
+        "jane iredale",
+        "lilah b.",
+        "rms beauty",
+        "surratt beauty"
+      ],
+      "products": [
+        {
+          "brand": "Anastasia Beverly Hills",
+          "product": "Luminous Foundation"
+        },
+        {
+          "brand": "BECCA Cosmetics",
+          "product": "Ultimate Coverage 24 Hour Foundation"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Hello Happy Air Stick Foundation SPF 20"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Hello Happy Flawless Brightening Foundation SPF 15"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Hello Happy Velvet Powder Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "CC+ Cream with SPF 50+"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Your Skin But Better Foundation + Skincare"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "Lock-It Foundation"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "Lock-It Powder Foundation"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "Lock-It Powder Foundation Refills"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "True Portrait Medium Coverage Shake Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Teint Idole Ultra Longwear Foundation Stick SPF 21"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Flawless Fusion Ultra-Longwear Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Flawless Lumière Radiance-Perfecting Foundation"
+        },
+        {
+          "brand": "NARS",
+          "product": "Natural Radiant Longwear Foundation"
+        },
+        {
+          "brand": "NARS",
+          "product": "Sheer Glow Foundation"
+        },
+        {
+          "brand": "NUDESTIX",
+          "product": "Tinted Cover Foundation"
+        },
+        {
+          "brand": "Perricone MD",
+          "product": "No Makeup Foundation Serum Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Smashbox",
+          "product": "Studio Skin 24 Hour Full Coverage Waterproof Foundation"
+        },
+        {
+          "brand": "Smashbox",
+          "product": "Studio Skin 24 Hour Oil-Free Hydra Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Amazonian Clay Full Coverage Airbrush Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Amazonian Clay Full Coverage Foundation SPF 15"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Clay Stick Foundation"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Matte 24 Hour Foundation"
+        },
+        {
+          "brand": "Urban Decay Cosmetics",
+          "product": "Hydromaniac Glowy Tinted Hydrator Foundation"
+        },
+        {
+          "brand": "Urban Decay Cosmetics",
+          "product": "Stay Naked The Fix Powder Foundation"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "TruBlend Matte Made Liquid Foundation"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Velvet Matte Longwear Foundation"
+        },
+        {
+          "brand": "J.Cat Beauty",
+          "product": "Skinsurance Max Coverage Silky Foundation"
+        },
+        {
+          "brand": "Catrice",
+          "product": "True Skin Hydrating Foundation"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "Pore Perfecting Liquid Foundation"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "TRUE COLOR Skin Perfecting Stick Foundation SPF 15"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "TRUE COLOR Pore Perfecting Crème Powder Foundation"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "TRUE COLOR Mineral Matte Crème Powder Foundation SPF 15"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "SuperStay Full Coverage Powder Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Matte Foundation Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "Makeup Revolution",
+          "product": "Fast Base Stick Foundation"
+        },
+        {
+          "brand": "Makeup Revolution",
+          "product": "Conceal & Define Satte Matte Powder Foundation"
+        },
+        {
+          "brand": "COVER FX",
+          "product": "Custom Cover Drops"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Vanish Seamless Finish Liquid Foundation"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Vanish Seamless Finish Foundation Stick"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Stay Matte Powder Foundation"
+        },
+        {
+          "brand": "W3LL PEOPLE",
+          "product": "Bio Base Pressed Foundation"
+        },
+        {
+          "brand": "PÜR",
+          "product": "4-in-1 Pressed Mineral Powder Foundation SPF 15"
+        },
+        {
+          "brand": "Winky Lux",
+          "product": "Diamond Powder Foundation"
+        },
+        {
+          "brand": "Milani",
+          "product": "Conceal + Perfect Smooth Finish Cream-To-Powder Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "ORIGINAL Foundation Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Adjustable Coverage Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Celebration Full Coverage Powder Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Celebration Foundation Illumination"
+        },
+        {
+          "brand": "Burt's Bees",
+          "product": "Mattifying Powder Foundation"
+        },
+        {
+          "brand": "PÜR",
+          "product": "4-In-1 Foundation Stick"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Moisturizing Foundation Stick"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Foundation Powder"
+        },
+        {
+          "brand": "J.Cat Beauty",
+          "product": "Aquasurance Compact Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible 24HR Fresh Wear Foundation In A Powder"
+        },
+        {
+          "brand": "MAC",
+          "product": "Studio Fix Soft Matte Foundation Stick"
+        },
+        {
+          "brand": "Au Naturale",
+          "product": "Zero Gravity C2P Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Your Skin But Better CC+ Airbrush Perfecting Color Correcting Setting Powder"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Travel Size Babassu Foundcealer Skincare Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Travel Size Face Tape Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BAREPRO Performance Wear Powder Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Almost Powder Makeup"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Superpowder Double Face Makeup"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Beyond Perfecting Powder Foundation + Concealer"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Mineral Powder Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Complexion Rescue Hydrating Foundation Stick Broad Spectrum SPF 25"
+        },
+        {
+          "brand": "jane iredale",
+          "product": "PurePressed Base Mineral Foundation Refill"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Undetectable Medium-to-Full Coverage Powder Foundation"
+        },
+        {
+          "brand": "Smashbox",
+          "product": "Halo Fresh Setting & Perfecting Powder"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Double Duty Beauty Shape Tape Pressed Powder"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Olay Simply Ageless Foundation"
+        },
+        {
+          "brand": "W3LL PEOPLE",
+          "product": "Narcissist Foundation Stick"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Stay In Place Matte Powder Foundation"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Quick Fix Body Foundation Stick"
+        },
+        {
+          "brand": "COVER FX",
+          "product": "Pressed Mineral Foundation"
+        },
+        {
+          "brand": "Wet n Wild",
+          "product": "PhotoFocus Stick Foundation"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Total Control Pro Drop Foundation"
+        },
+        {
+          "brand": "Hynt Beauty",
+          "product": "Encore Pressed Powder Foundation"
+        },
+        {
+          "brand": "MAC",
+          "product": "Studio Fix Powder Plus Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Dual Finish Multi-Tasking Lightweight Pressed Powder Foundation"
+        },
+        {
+          "brand": "e.l.f. Cosmetics",
+          "product": "Flawless Finish Foundation"
+        },
+        {
+          "brand": "Makeup Revolution",
+          "product": "Conceal & Hydrate Foundation"
+        },
+        {
+          "brand": "Makeup Revolution",
+          "product": "Conceal & Define Full Coverage Foundation"
+        },
+        {
+          "brand": "Makeup Revolution",
+          "product": "Conceal & Glow Foundation"
+        },
+        {
+          "brand": "KIKO Milano",
+          "product": "Tuscan Sunshine Luminous Foundation"
+        },
+        {
+          "brand": "MAC",
+          "product": "Pro Longwear Nourishing Waterproof Foundation"
+        },
+        {
+          "brand": "Pacifica",
+          "product": "Alight Clean Foundation"
+        },
+        {
+          "brand": "Beauty Bakerie",
+          "product": "InstaBake Aqua Glass Foundation"
+        },
+        {
+          "brand": "jane iredale",
+          "product": "Beyond Matte Liquid Foundation"
+        },
+        {
+          "brand": "L.A. Girl",
+          "product": "Pro Coverage Liquid Foundation"
+        },
+        {
+          "brand": "Wet n Wild",
+          "product": "Photo Focus Dewy Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "True Match Super-Blendable Foundation Makeup"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Makeup For Combo/Oily Skin"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Superbalanced Makeup"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Cover Creme Full Coverage Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Even Better Makeup Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Acne Solutions Liquid Makeup"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Fit Me Dewy + Smooth Foundation"
+        },
+        {
+          "brand": "Almay",
+          "product": "Clear Complexion Make Myself Clear Makeup"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "True Match Lumi Healthy Luminous Makeup"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Stay Matte Oil-Free Makeup"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Smooth Liquid Camo Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Beyond Perfecting Foundation + Concealer"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Fit Me Matte + Poreless Liquid Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible Pro-Matte Liquid Longwear Foundation"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Undetectable Medium-to-Full Coverage Foundation"
+        },
+        {
+          "brand": "Juice Beauty",
+          "product": "PHYTO-PIGMENTS Flawless Serum Foundation"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Makeup For Normal/Dry Skin"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible Pro-Glow Foundation"
+        },
+        {
+          "brand": "Urban Decay Cosmetics",
+          "product": "All Nighter Liquid Full Coverage Foundation"
+        },
+        {
+          "brand": "COVER FX",
+          "product": "Natural Finish Foundation"
+        },
+        {
+          "brand": "MAC",
+          "product": "Studio Waterweight SPF 30 Foundation"
+        },
+        {
+          "brand": "MAC",
+          "product": "Studio Fix Fluid SPF 15 Foundation"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Simply Ageless 3-In-1 Liquid Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BAREPRO Performance Wear Liquid Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Maximum Cover Camouflage Makeup for Face and Body SPF 15"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Lines Sheer Liquid Foundation"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Flawless Creator Liquid Foundation Drops"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Even Better Glow Light Reflecting Makeup Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "Burt's Bees",
+          "product": "Goodness Glows Liquid Foundation"
+        },
+        {
+          "brand": "Wet n Wild",
+          "product": "PhotoFocus Liquid Foundation"
+        },
+        {
+          "brand": "Almay",
+          "product": "Smart Shade Skintone Matching Makeup"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Full Cover Foundation"
+        },
+        {
+          "brand": "Milani",
+          "product": "Conceal + Perfect 2-in-1 Foundation + Concealer"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Light Soft Matte Hydra Makeup"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Can't Stop Won't Stop Foundation"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Stay-in-Place Makeup"
+        },
+        {
+          "brand": "Physicians Formula",
+          "product": "The Healthy Foundation SPF 20"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Super Stay Full Coverage Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible Fresh Wear 24HR Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Teint Idole Ultra Wear 24H Long Wear Foundation"
+        },
+        {
+          "brand": "L.A. Girl",
+          "product": "Pro Matte Mixing Pigment"
+        },
+        {
+          "brand": "L.A. Girl",
+          "product": "Pro.Matte Foundation"
+        },
+        {
+          "brand": "Morphe",
+          "product": "Fluidity Full-Coverage Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Babassu Foundcealer Skincare Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "PÜR",
+          "product": "4-In-1 Love Your Selfie Longwear Foundation & Concealer"
+        },
+        {
+          "brand": "UOMA Beauty",
+          "product": "Say What?! Foundation"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Dream Urban Cover Flawless Coverage Foundation SPF 50"
+        },
+        {
+          "brand": "Elcie Cosmetics",
+          "product": "Micro Silque Foundation"
+        },
+        {
+          "brand": "Urban Decay Cosmetics",
+          "product": "Stay Naked Weightless Liquid Foundation"
+        },
+        {
+          "brand": "Juvia's Place",
+          "product": "I Am Magic Foundation"
+        },
+        {
+          "brand": "Ofra Cosmetics",
+          "product": "Absolute Cover Foundation"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Effortless Effect Foundation"
+        },
+        {
+          "brand": "florence by mills",
+          "product": "Like a Light Skin Tint"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Clean Fresh Skin Milk Foundation"
+        },
+        {
+          "brand": "Milani",
+          "product": "Screen Queen Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "ORIGINAL Liquid Mineral Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Dream Radiant Liquid Foundation"
+        },
+        {
+          "brand": "LORAC",
+          "product": "PRO Soft Focus Longwear Foundation"
+        },
+        {
+          "brand": "Physicians Formula",
+          "product": "Silk Foundation Elixir"
+        },
+        {
+          "brand": "Physicians Formula",
+          "product": "NF Sheer Line Of Defense Foundation SPF 30"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Foundation Oil-Free Matte Full Coverage Moisturizer with SPF 50+"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Rénergie Lift Makeup Lightweight Liquid Foundation SPF 27"
+        },
+        {
+          "brand": "Morphe",
+          "product": "Morphe 2 Hint Hint Skin Tint"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Age Perfect Radiant Serum Foundation"
+        },
+        {
+          "brand": "The Ordinary",
+          "product": "Coverage Foundation"
+        },
+        {
+          "brand": "The Ordinary",
+          "product": "Serum Foundation"
+        },
+        {
+          "brand": "ColourPop",
+          "product": "Pretty Fresh Foundation"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Light Cover Liquid Foundation"
+        },
+        {
+          "brand": "Almay",
+          "product": "Skin Perfecting Healthy Biome Makeup"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Veil Fluid Makeup"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Immaculate Liquid Powder Foundation"
+        },
+        {
+          "brand": "FLOWER Beauty",
+          "product": "Light Illusion Liquid Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Face Tape Foundation"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Full Spectrum Matte Ambition All Day Foundation"
+        },
+        {
+          "brand": "jane iredale",
+          "product": "Liquid Minerals A Foundation"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Born To Glow Naturally Radiant Foundation"
+        },
+        {
+          "brand": "VDL",
+          "product": "Perfect Lasting Foundation"
+        },
+        {
+          "brand": "ZOEVA",
+          "product": "Authentik Skin Natural Luminous Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Foundation Full Coverage Moisturizer with SPF 50+"
+        },
+        {
+          "brand": "Catrice",
+          "product": "HD Liquid Coverage Foundation"
+        },
+        {
+          "brand": "Essence",
+          "product": "Pretty Natural Hydrating Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "CC+ Cream Illumination SPF 50+"
+        },
+        {
+          "brand": "Exa",
+          "product": "High Fidelity Foundation"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Youthful Glow Foundation Serum Drops"
+        },
+        {
+          "brand": "SMITH & CULT",
+          "product": "Veiled Threat Weightless Micro-Blurring Foundation"
+        },
+        {
+          "brand": "COVER FX",
+          "product": "Power Play Foundation"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Futurist Hydra Rescue Moisturizing Makeup SPF 45"
+        },
+        {
+          "brand": "Au Naturale",
+          "product": "Creme Starter Kit"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Leg and Body Makeup"
+        },
+        {
+          "brand": "Dose Of Colors",
+          "product": "Meet Your Hue Foundation"
+        },
+        {
+          "brand": "FENTY BEAUTY by Rihanna",
+          "product": "Pro Filt'r Soft Matte Powder Foundation"
+        },
+        {
+          "brand": "FENTY BEAUTY by Rihanna",
+          "product": "Pro Filt'r Soft Matte Longwear Foundation"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Luminous Silk Perfect Glow Flawless Oil-Free Foundation"
+        },
+        {
+          "brand": "ILIA",
+          "product": "Super Serum Skin Tint SPF 40 Foundation"
+        },
+        {
+          "brand": "NARS",
+          "product": "Soft Matte Complete Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Ultra HD Invisible Cover Foundation"
+        },
+        {
+          "brand": "beautyblender",
+          "product": "Bounce™ Liquid Whip Long Wear Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "COMPLEXION RESCUE™ Tinted Moisturizer with Hyaluronic Acid and Mineral SPF 30"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Foundation"
+        },
+        {
+          "brand": "Rare Beauty by Selena Gomez",
+          "product": "Liquid Touch Weightless Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Reboot Active Care Revitalizing Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Matte Velvet Skin Blurring Powder Foundation"
+        },
+        {
+          "brand": "Charlotte Tilbury",
+          "product": "Airbrush Flawless Longwear Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Tinted Moisturizer Natural Skin Perfector Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "FENTY BEAUTY by Rihanna",
+          "product": "Pro Filt'r Hydrating Longwear Foundation"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "10 Hour Wear Perfection Foundation"
+        },
+        {
+          "brand": "HUDA BEAUTY",
+          "product": "#FauxFilter Skin Finish Buildable Coverage Foundation Stick"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dior Airflash Spray Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Tinted Moisturizer Broad Spectrum SPF 20 - Oil Free"
+        },
+        {
+          "brand": "NARS",
+          "product": "Pure Radiant Tinted Moisturizer Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Matte Perfection Powder Foundation"
+        },
+        {
+          "brand": "Dior",
+          "product": "BACKSTAGE Face & Body Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "SEA Water Foundation Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "Gucci",
+          "product": "Fluide De Beauté Fini Naturel - Natural Finish Fluid Foundation"
+        },
+        {
+          "brand": "ILIA",
+          "product": "True Skin Serum Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BAREPRO Longwear Powder Foundation "
+        },
+        {
+          "brand": "Dr. Jart+",
+          "product": "Premium Beauty Balm SPF 40"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Sheer Finish Pressed Setting Powder"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Matte Velvet Skin Full Coverage Foundation"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Long-Wear Weightless Foundation SPF 15"
+        },
+        {
+          "brand": "PAT McGRATH LABS",
+          "product": "Sublime Perfection Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "CC+ Cream Oil-Free Matte with SPF 40"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BarePRO™ 24 hour Longwear Liquid Foundation with Mineral SPF 20 "
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Matte Loose Powder Mineral Foundation SPF 15 "
+        },
+        {
+          "brand": "Tarte",
+          "product": "BB Tinted Treatment 12-Hour Primer Broad Spectrum SPF 30 Sunscreen"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Make No Mistake Foundation & Concealer Stick"
+        },
+        {
+          "brand": "Yves Saint Laurent",
+          "product": "All Hours Longwear Natural Matte Foundation"
+        },
+        {
+          "brand": "BECCA Cosmetics",
+          "product": "Skin Love Weightless Blur Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Ultra HD Invisible Cover Stick Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Smooth Finish Foundation Powder"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Maracuja Hydrating Tinted Moisturizer"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dior Forever Skin Glow Foundation"
+        },
+        {
+          "brand": "MILK MAKEUP",
+          "product": "Sunshine Skin Tint SPF 30"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dior Forever Matte Foundation"
+        },
+        {
+          "brand": "Kosas",
+          "product": "Tinted Face Oil Foundation"
+        },
+        {
+          "brand": "HUDA BEAUTY",
+          "product": "#FauxFilter Full Coverage Matte Foundation"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "MicroSmooth Baked Powder Foundation"
+        },
+        {
+          "brand": "TOM FORD",
+          "product": "Traceless Soft Matte Foundation"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Foundation Stick"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Perfection Mist Airbrush Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Redness Neutralizing Color-Correcting Cream"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Neo Nude Foundation"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Power Fabric Longwear High Cover Foundation SPF 25"
+        },
+        {
+          "brand": "Shiseido",
+          "product": "Synchro Skin Self-Refreshing Foundation SPF 30"
+        },
+        {
+          "brand": "La Mer",
+          "product": "The Soft Fluid Long Wear Foundation SPF 20"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Stay-Matte Sheer Pressed Powder"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Pressed Powder Foundation"
+        },
+        {
+          "brand": "rms beauty",
+          "product": "\"Un\" Cover-up Concealer"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Foundation SPF 15"
+        },
+        {
+          "brand": "MILK MAKEUP",
+          "product": "Blur Liquid Matte Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Silk Crème Oil Free Photo Edition Foundation"
+        },
+        {
+          "brand": "Charlotte Tilbury",
+          "product": "Light Wonder Foundation"
+        },
+        {
+          "brand": "Natasha Denona",
+          "product": "Transformatte Pore Vanishing Matte Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Blemish Rescue™ Salicylic Acid Loose Powder Foundation "
+        },
+        {
+          "brand": "Yves Saint Laurent",
+          "product": "Touche Eclat Le Teint Radiant Liquid Foundation"
+        },
+        {
+          "brand": "AMOREPACIFIC",
+          "product": "Color Control Cushion Compact Broad Spectrum SPF 50+"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Peach Perfect Comfort Matte Foundation – Peaches and Cream Collection"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "SKIN FEELS GOOD Skin Nourishing Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Moisture Surge CC Cream Hydrating Colour Corrector Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "NARS",
+          "product": "All Day Luminous Weightless Foundation"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Illusion® Hyaluronic Skin Tint"
+        },
+        {
+          "brand": "Dior",
+          "product": "Diorskin Forever Undercover Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "COMPLEXION RESCUE™ Hydrating Foundation Stick with Mineral SPF 25 "
+        },
+        {
+          "brand": "Tarte",
+          "product": "Amazonian Clay BB Tinted Moisturizer Broad Spectrum SPF 20 Sunscreen"
+        },
+        {
+          "brand": "MILK MAKEUP",
+          "product": "Flex Foundation Stick"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dreamskin Fresh & Perfect Cushion Broad Spectrum SPF 50"
+        },
+        {
+          "brand": "Yves Saint Laurent",
+          "product": "Touche Eclat All-In-One Glow Foundation"
+        },
+        {
+          "brand": "TOM FORD",
+          "product": "Traceless Foundation Stick"
+        },
+        {
+          "brand": "Charlotte Tilbury",
+          "product": "Magic Foundation"
+        },
+        {
+          "brand": "Dior",
+          "product": "Diorskin Forever Perfect Matte Powder Foundation"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Matte Perfection Tinted Moisturizer"
+        },
+        {
+          "brand": "Bite Beauty",
+          "product": "Changemaker Supercharged Micellar Foundation"
+        },
+        {
+          "brand": "La Mer",
+          "product": "The Luminous Lifting Cushion Foundation SPF 20 + Refill"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Silk Crème Moisturizing Photo Edition Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Acne Solutions™ BB Cream SPF 40"
+        },
+        {
+          "brand": "Erborian",
+          "product": "BB Cream Tinted Moisturizer Broad Spectrum SPF20"
+        },
+        {
+          "brand": "Guerlain",
+          "product": "Lingerie De Peau Natural Perfection Foundation SPF 20"
+        },
+        {
+          "brand": "Josie Maran",
+          "product": "Vibrancy Argan Oil Foundation Fluid"
+        },
+        {
+          "brand": "Marc Jacobs Beauty",
+          "product": "Re(marc)able Full Cover Foundation Concentrate"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Weightless Powder Foundation"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Luminous Silk Compact Powder Foundation"
+        },
+        {
+          "brand": "Anastasia Beverly Hills",
+          "product": "Stick Foundation"
+        },
+        {
+          "brand": "Wander Beauty",
+          "product": "Nude Illusion Liquid Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Prime Time™ BB Tinted Primer Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Designer Lift Smoothing Firming Full Coverage Foundation with SPF 20"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Matte Perfection Full Coverage Foundation"
+        },
+        {
+          "brand": "KEVYN AUCOIN",
+          "product": "Foundation Balm"
+        },
+        {
+          "brand": "Jouer Cosmetics",
+          "product": "Essential High Coverage Crème Foundation"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Long-Wear Fluid Powder Foundation SPF 20"
+        },
+        {
+          "brand": "Dr. Jart+",
+          "product": "Black Label Detox BB Beauty Balm"
+        },
+        {
+          "brand": "NUDESTIX",
+          "product": "Nudies Tinted Blur Stick"
+        },
+        {
+          "brand": "Guerlain",
+          "product": "L'Essentiel Natural Longwear Foundation SPF 20"
+        },
+        {
+          "brand": "Koh Gen Do",
+          "product": "Aqua Foundation"
+        },
+        {
+          "brand": "Smashbox",
+          "product": "Primer + Foundation Customizable Set"
+        },
+        {
+          "brand": "COOLA",
+          "product": "Rōsilliance™ Organic BB+ Cream SPF 30"
+        },
+        {
+          "brand": "Givenchy",
+          "product": "Matissime Velvet Radiant Mattifying Fluid Foundation SPF 20"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Clean Glowing Skin Foundation"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Crema Nuda Supreme Glow Reviving Tinted Moisturizer"
+        },
+        {
+          "brand": "KEVYN AUCOIN",
+          "product": "The Etherealist Foundation"
+        },
+        {
+          "brand": "Givenchy",
+          "product": "Teint Couture Everwear 24H Foundation SPF 20"
+        },
+        {
+          "brand": "Josie Maran",
+          "product": "Argan Matchmaker Serum Foundation"
+        },
+        {
+          "brand": "Wander Beauty",
+          "product": "Wanderlust Powder Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Water Blend Face & Body Foundation"
+        },
+        {
+          "brand": "Shiseido",
+          "product": "Synchro Skin Self-Refreshing Custom Finish Powder Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Chubby in the Nude Foundation Stick"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dreamskin Fresh & Perfect Cushion Broad Spectrum SPF 50 Refill"
+        },
+        {
+          "brand": "rms beauty",
+          "product": "\"Un\" Cover-Up Cream Foundation"
+        },
+        {
+          "brand": "Josie Maran",
+          "product": "Argan Daily Defense Lotion SPF 30"
+        },
+        {
+          "brand": "surratt beauty",
+          "product": "Surreal Skin Foundation Wand"
+        },
+        {
+          "brand": "Dr. Dennis Gross Skincare",
+          "product": "Instant Radiance Sun Defense Sunscreen Broad Spectrum SPF 40"
+        },
+        {
+          "brand": "LAWLESS",
+          "product": "Woke Up Like This Flawless Finish Foundation"
+        },
+        {
+          "brand": "Natasha Denona",
+          "product": "Foundation X+"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Age Defense BB Cream Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "Marc Jacobs Beauty",
+          "product": "Shameless Youthful-Look 24H Foundation SPF 25"
+        },
+        {
+          "brand": "Givenchy",
+          "product": "Teint Couture City Balm Radiant Perfecting Skin Tint SPF 25"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "I AM AN ORIGINAL GET STARTED® KIT Original Loose Mineral Foundation Customizable Set"
+        },
+        {
+          "brand": "Origins",
+          "product": "Pretty in Bloom™ SPF 20 Flower-Infused Long-Wear Foundation"
+        },
+        {
+          "brand": "KEVYN AUCOIN",
+          "product": "Stripped Nude Skin Tint"
+        },
+        {
+          "brand": "boscia",
+          "product": "Skin Perfecting BB Cream Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "Shiseido",
+          "product": "Sports BB SPF 50+"
+        },
+        {
+          "brand": "lilah b.",
+          "product": "Marvelous Matte™ Crème Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Even Better Refresh™ Hydrating and Repairing Foundation"
+        },
+        {
+          "brand": "Natasha Denona",
+          "product": "Face Glow Foundation"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Maestro Fusion Makeup SPF 15 Liquid Foundation"
+        },
+        {
+          "brand": "Antonym",
+          "product": "Skin Esteem Organic Liquid Foundation"
+        },
+        {
+          "brand": "Pretty Vulgar",
+          "product": "Bird's Nest Blurring Beauty Mousse CC Cream"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Superbalanced Silk Makeup Broad Spectrum 15"
+        },
+        {
+          "brand": "Black Up",
+          "product": "Full Coverage Cream Foundation"
+        },
+        {
+          "brand": "Pretty Vulgar",
+          "product": "Cool AF Lava Water Foundation"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Mini Hello Happy Flawless Brightening Foundation SPF 15"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Best Skin Ever Liquid Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Bienfait Teinté Beauty Balm Sunscreen Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "Antonym",
+          "product": "Certified Organic Baked Foundation"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Hello Happy Soft Blur Foundation"
+        },
+        {
+          "brand": "Urban Decay Cosmetics",
+          "product": "Naked Skin Ultra Definition Pressed Finishing Powder"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "bareSkin® Pure Brightening Serum Foundation Broad Spectrum SPF 20"
+        }
+      ],
+      "exact_duplicate_excess": 0,
+      "exact_duplicate_members": 0
+    },
+    "2021_annotations": {
+      "rows": 5307,
+      "columns": 9,
+      "column_names": [
+        "brand",
+        "product",
+        "url",
+        "imgSrc",
+        "name",
+        "categories",
+        "specific",
+        "hex",
+        "lightness"
+      ],
+      "inferred_dtypes": {
+        "brand": "str",
+        "product": "str",
+        "url": "str",
+        "imgSrc": "str",
+        "name": "str",
+        "categories": "str",
+        "specific": "str",
+        "hex": "str",
+        "lightness": "float64"
+      },
+      "missing": {
+        "brand": 0,
+        "product": 0,
+        "url": 0,
+        "imgSrc": 0,
+        "name": 0,
+        "categories": 0,
+        "specific": 1909,
+        "hex": 0,
+        "lightness": 0
+      },
+      "unique_brands": 93,
+      "brand_product_pairs": 270,
+      "brands": [
+        "AMOREPACIFIC",
+        "Almay",
+        "Anastasia Beverly Hills",
+        "Antonym",
+        "Armani Beauty",
+        "Au Naturale",
+        "BECCA Cosmetics",
+        "BLK/OPL",
+        "Beauty Bakerie",
+        "Benefit Cosmetics",
+        "Bobbi Brown",
+        "Burt's Bees",
+        "COOLA",
+        "COVER FX",
+        "Catrice",
+        "Charlotte Tilbury",
+        "Clinique",
+        "ColourPop",
+        "CoverGirl",
+        "Dermablend",
+        "Dior",
+        "Dose Of Colors",
+        "Dr. Dennis Gross Skincare",
+        "Dr. Jart+",
+        "Elcie Cosmetics",
+        "Erborian",
+        "Essence",
+        "Estée Lauder",
+        "Exa",
+        "FLOWER Beauty",
+        "Givenchy",
+        "Guerlain",
+        "HOURGLASS",
+        "HUDA BEAUTY",
+        "Hynt Beauty",
+        "ILIA",
+        "It Cosmetics",
+        "J.Cat Beauty",
+        "Josie Maran",
+        "Jouer Cosmetics",
+        "Juice Beauty",
+        "Juvia's Place",
+        "KEVYN AUCOIN",
+        "KIKO Milano",
+        "KVD Vegan Beauty",
+        "Koh Gen Do",
+        "L'Oréal",
+        "L.A. Girl",
+        "LAWLESS",
+        "La Mer",
+        "Lancôme",
+        "Laura Mercier",
+        "MAKE UP FOR EVER",
+        "MILK MAKEUP",
+        "Marc Jacobs Beauty",
+        "Maybelline",
+        "Milani",
+        "Morphe",
+        "NARS",
+        "NUDESTIX",
+        "NYX Professional Makeup",
+        "Natasha Denona",
+        "PAT McGRATH LABS",
+        "Pacifica",
+        "Perricone MD",
+        "Physicians Formula",
+        "Pretty Vulgar",
+        "PÜR",
+        "Revlon",
+        "SEPHORA COLLECTION",
+        "SMITH & CULT",
+        "Shiseido",
+        "Smashbox",
+        "TOM FORD",
+        "Tarte",
+        "Too Faced",
+        "ULTA",
+        "UOMA Beauty",
+        "Urban Decay Cosmetics",
+        "VDL",
+        "W3LL PEOPLE",
+        "Wander Beauty",
+        "Wet n Wild",
+        "Winky Lux",
+        "Yves Saint Laurent",
+        "ZOEVA",
+        "bareMinerals",
+        "beautyblender",
+        "boscia",
+        "e.l.f. Cosmetics",
+        "jane iredale",
+        "lilah b.",
+        "rms beauty"
+      ],
+      "products": [
+        {
+          "brand": "BECCA Cosmetics",
+          "product": "Ultimate Coverage 24 Hour Foundation"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Hello Happy Flawless Brightening Foundation SPF 15"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Hello Happy Velvet Powder Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "CC+ Cream with SPF 50+"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Your Skin But Better Foundation + Skincare"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "Lock-It Foundation"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "Lock-It Powder Foundation"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "Lock-It Powder Foundation Refills"
+        },
+        {
+          "brand": "KVD Vegan Beauty",
+          "product": "True Portrait Medium Coverage Shake Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Teint Idole Ultra Longwear Foundation Stick SPF 21"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Flawless Fusion Ultra-Longwear Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Flawless Lumière Radiance-Perfecting Foundation"
+        },
+        {
+          "brand": "NARS",
+          "product": "Natural Radiant Longwear Foundation"
+        },
+        {
+          "brand": "NARS",
+          "product": "Sheer Glow Foundation"
+        },
+        {
+          "brand": "NUDESTIX",
+          "product": "Tinted Cover Foundation"
+        },
+        {
+          "brand": "Perricone MD",
+          "product": "No Makeup Foundation Serum Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Amazonian Clay Full Coverage Airbrush Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Amazonian Clay Full Coverage Foundation SPF 15"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Clay Stick Foundation"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Matte 24 Hour Foundation"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "TruBlend Matte Made Liquid Foundation"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Velvet Matte Longwear Foundation"
+        },
+        {
+          "brand": "J.Cat Beauty",
+          "product": "Skinsurance Max Coverage Silky Foundation"
+        },
+        {
+          "brand": "Catrice",
+          "product": "True Skin Hydrating Foundation"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "Pore Perfecting Liquid Foundation"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "TRUE COLOR Skin Perfecting Stick Foundation SPF 15"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "TRUE COLOR Pore Perfecting Crème Powder Foundation"
+        },
+        {
+          "brand": "BLK/OPL",
+          "product": "TRUE COLOR Mineral Matte Crème Powder Foundation SPF 15"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "SuperStay Full Coverage Powder Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Matte Foundation Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "COVER FX",
+          "product": "Custom Cover Drops"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Vanish Seamless Finish Liquid Foundation"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Vanish Seamless Finish Foundation Stick"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Stay Matte Powder Foundation"
+        },
+        {
+          "brand": "W3LL PEOPLE",
+          "product": "Bio Base Pressed Foundation"
+        },
+        {
+          "brand": "PÜR",
+          "product": "4-in-1 Pressed Mineral Powder Foundation SPF 15"
+        },
+        {
+          "brand": "Winky Lux",
+          "product": "Diamond Powder Foundation"
+        },
+        {
+          "brand": "Milani",
+          "product": "Conceal + Perfect Smooth Finish Cream-To-Powder Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "ORIGINAL Foundation Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Adjustable Coverage Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Celebration Full Coverage Powder Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Celebration Foundation Illumination"
+        },
+        {
+          "brand": "Burt's Bees",
+          "product": "Mattifying Powder Foundation"
+        },
+        {
+          "brand": "PÜR",
+          "product": "4-In-1 Foundation Stick"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Moisturizing Foundation Stick"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Foundation Powder"
+        },
+        {
+          "brand": "J.Cat Beauty",
+          "product": "Aquasurance Compact Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible 24HR Fresh Wear Foundation In A Powder"
+        },
+        {
+          "brand": "Au Naturale",
+          "product": "Zero Gravity C2P Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Your Skin But Better CC+ Airbrush Perfecting Color Correcting Setting Powder"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Travel Size Babassu Foundcealer Skincare Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Travel Size Face Tape Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BAREPRO Performance Wear Powder Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Almost Powder Makeup"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Superpowder Double Face Makeup"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Beyond Perfecting Powder Foundation + Concealer"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Mineral Powder Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Complexion Rescue Hydrating Foundation Stick Broad Spectrum SPF 25"
+        },
+        {
+          "brand": "jane iredale",
+          "product": "PurePressed Base Mineral Foundation Refill"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Undetectable Medium-to-Full Coverage Powder Foundation"
+        },
+        {
+          "brand": "Smashbox",
+          "product": "Halo Fresh Setting & Perfecting Powder"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Double Duty Beauty Shape Tape Pressed Powder"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Olay Simply Ageless Foundation"
+        },
+        {
+          "brand": "W3LL PEOPLE",
+          "product": "Narcissist Foundation Stick"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Stay In Place Matte Powder Foundation"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Quick Fix Body Foundation Stick"
+        },
+        {
+          "brand": "Wet n Wild",
+          "product": "PhotoFocus Stick Foundation"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Total Control Pro Drop Foundation"
+        },
+        {
+          "brand": "Hynt Beauty",
+          "product": "Encore Pressed Powder Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Dual Finish Multi-Tasking Lightweight Pressed Powder Foundation"
+        },
+        {
+          "brand": "e.l.f. Cosmetics",
+          "product": "Flawless Finish Foundation"
+        },
+        {
+          "brand": "KIKO Milano",
+          "product": "Tuscan Sunshine Luminous Foundation"
+        },
+        {
+          "brand": "Pacifica",
+          "product": "Alight Clean Foundation"
+        },
+        {
+          "brand": "Beauty Bakerie",
+          "product": "InstaBake Aqua Glass Foundation"
+        },
+        {
+          "brand": "L.A. Girl",
+          "product": "Pro Coverage Liquid Foundation"
+        },
+        {
+          "brand": "Wet n Wild",
+          "product": "Photo Focus Dewy Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "True Match Super-Blendable Foundation Makeup"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Makeup For Combo/Oily Skin"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Superbalanced Makeup"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Cover Creme Full Coverage Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Even Better Makeup Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Acne Solutions Liquid Makeup"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Fit Me Dewy + Smooth Foundation"
+        },
+        {
+          "brand": "Almay",
+          "product": "Clear Complexion Make Myself Clear Makeup"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "True Match Lumi Healthy Luminous Makeup"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Stay Matte Oil-Free Makeup"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Smooth Liquid Camo Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Beyond Perfecting Foundation + Concealer"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Fit Me Matte + Poreless Liquid Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible Pro-Matte Liquid Longwear Foundation"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Undetectable Medium-to-Full Coverage Foundation"
+        },
+        {
+          "brand": "Juice Beauty",
+          "product": "PHYTO-PIGMENTS Flawless Serum Foundation"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Makeup For Normal/Dry Skin"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible Pro-Glow Foundation"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Simply Ageless 3-In-1 Liquid Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BAREPRO Performance Wear Liquid Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Maximum Cover Camouflage Makeup for Face and Body SPF 15"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Lines Sheer Liquid Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Even Better Glow Light Reflecting Makeup Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "Burt's Bees",
+          "product": "Goodness Glows Liquid Foundation"
+        },
+        {
+          "brand": "Wet n Wild",
+          "product": "PhotoFocus Liquid Foundation"
+        },
+        {
+          "brand": "Almay",
+          "product": "Smart Shade Skintone Matching Makeup"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Full Cover Foundation"
+        },
+        {
+          "brand": "Milani",
+          "product": "Conceal + Perfect 2-in-1 Foundation + Concealer"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Light Soft Matte Hydra Makeup"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Can't Stop Won't Stop Foundation"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Double Wear Stay-in-Place Makeup"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Super Stay Full Coverage Foundation"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Infallible Fresh Wear 24HR Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Teint Idole Ultra Wear 24H Long Wear Foundation"
+        },
+        {
+          "brand": "L.A. Girl",
+          "product": "Pro Matte Mixing Pigment"
+        },
+        {
+          "brand": "L.A. Girl",
+          "product": "Pro.Matte Foundation"
+        },
+        {
+          "brand": "Morphe",
+          "product": "Fluidity Full-Coverage Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Babassu Foundcealer Skincare Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "PÜR",
+          "product": "4-In-1 Love Your Selfie Longwear Foundation & Concealer"
+        },
+        {
+          "brand": "UOMA Beauty",
+          "product": "Say What?! Foundation"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Dream Urban Cover Flawless Coverage Foundation SPF 50"
+        },
+        {
+          "brand": "Elcie Cosmetics",
+          "product": "Micro Silque Foundation"
+        },
+        {
+          "brand": "Juvia's Place",
+          "product": "I Am Magic Foundation"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Effortless Effect Foundation"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Clean Fresh Skin Milk Foundation"
+        },
+        {
+          "brand": "Milani",
+          "product": "Screen Queen Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "ORIGINAL Liquid Mineral Foundation Broad Spectrum SPF 20"
+        },
+        {
+          "brand": "Maybelline",
+          "product": "Dream Radiant Liquid Foundation"
+        },
+        {
+          "brand": "Physicians Formula",
+          "product": "Silk Foundation Elixir"
+        },
+        {
+          "brand": "Physicians Formula",
+          "product": "NF Sheer Line Of Defense Foundation SPF 30"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Foundation Oil-Free Matte Full Coverage Moisturizer with SPF 50+"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Rénergie Lift Makeup Lightweight Liquid Foundation SPF 27"
+        },
+        {
+          "brand": "Morphe",
+          "product": "Morphe 2 Hint Hint Skin Tint"
+        },
+        {
+          "brand": "L'Oréal",
+          "product": "Age Perfect Radiant Serum Foundation"
+        },
+        {
+          "brand": "ColourPop",
+          "product": "Pretty Fresh Foundation"
+        },
+        {
+          "brand": "Revlon",
+          "product": "ColorStay Light Cover Liquid Foundation"
+        },
+        {
+          "brand": "Almay",
+          "product": "Skin Perfecting Healthy Biome Makeup"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Veil Fluid Makeup"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Immaculate Liquid Powder Foundation"
+        },
+        {
+          "brand": "FLOWER Beauty",
+          "product": "Light Illusion Liquid Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Face Tape Foundation"
+        },
+        {
+          "brand": "CoverGirl",
+          "product": "Full Spectrum Matte Ambition All Day Foundation"
+        },
+        {
+          "brand": "jane iredale",
+          "product": "Liquid Minerals A Foundation"
+        },
+        {
+          "brand": "NYX Professional Makeup",
+          "product": "Born To Glow Naturally Radiant Foundation"
+        },
+        {
+          "brand": "VDL",
+          "product": "Perfect Lasting Foundation"
+        },
+        {
+          "brand": "ZOEVA",
+          "product": "Authentik Skin Natural Luminous Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Foundation Full Coverage Moisturizer with SPF 50+"
+        },
+        {
+          "brand": "Catrice",
+          "product": "HD Liquid Coverage Foundation"
+        },
+        {
+          "brand": "Essence",
+          "product": "Pretty Natural Hydrating Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "CC+ Cream Illumination SPF 50+"
+        },
+        {
+          "brand": "Exa",
+          "product": "High Fidelity Foundation"
+        },
+        {
+          "brand": "ULTA",
+          "product": "Youthful Glow Foundation Serum Drops"
+        },
+        {
+          "brand": "SMITH & CULT",
+          "product": "Veiled Threat Weightless Micro-Blurring Foundation"
+        },
+        {
+          "brand": "Estée Lauder",
+          "product": "Futurist Hydra Rescue Moisturizing Makeup SPF 45"
+        },
+        {
+          "brand": "Au Naturale",
+          "product": "Creme Starter Kit"
+        },
+        {
+          "brand": "Dermablend",
+          "product": "Leg and Body Makeup"
+        },
+        {
+          "brand": "Dose Of Colors",
+          "product": "Meet Your Hue Foundation"
+        },
+        {
+          "brand": "ILIA",
+          "product": "Super Serum Skin Tint SPF 40 Foundation"
+        },
+        {
+          "brand": "NARS",
+          "product": "Soft Matte Complete Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Ultra HD Invisible Cover Foundation"
+        },
+        {
+          "brand": "beautyblender",
+          "product": "Bounce™ Liquid Whip Long Wear Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "COMPLEXION RESCUE™ Tinted Moisturizer with Hyaluronic Acid and Mineral SPF 30"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Reboot Active Care Revitalizing Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Matte Velvet Skin Blurring Powder Foundation"
+        },
+        {
+          "brand": "Charlotte Tilbury",
+          "product": "Airbrush Flawless Longwear Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Tinted Moisturizer Natural Skin Perfector Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "10 Hour Wear Perfection Foundation"
+        },
+        {
+          "brand": "HUDA BEAUTY",
+          "product": "#FauxFilter Skin Finish Buildable Coverage Foundation Stick"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dior Airflash Spray Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Tinted Moisturizer Broad Spectrum SPF 20 - Oil Free"
+        },
+        {
+          "brand": "NARS",
+          "product": "Pure Radiant Tinted Moisturizer Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Matte Perfection Powder Foundation"
+        },
+        {
+          "brand": "Dior",
+          "product": "BACKSTAGE Face & Body Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "SEA Water Foundation Broad Spectrum SPF 15"
+        },
+        {
+          "brand": "ILIA",
+          "product": "True Skin Serum Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BAREPRO Longwear Powder Foundation "
+        },
+        {
+          "brand": "Dr. Jart+",
+          "product": "Premium Beauty Balm SPF 40"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Sheer Finish Pressed Setting Powder"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Matte Velvet Skin Full Coverage Foundation"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Long-Wear Weightless Foundation SPF 15"
+        },
+        {
+          "brand": "PAT McGRATH LABS",
+          "product": "Sublime Perfection Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "CC+ Cream Oil-Free Matte with SPF 40"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "BarePRO™ 24 hour Longwear Liquid Foundation with Mineral SPF 20 "
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Matte Loose Powder Mineral Foundation SPF 15 "
+        },
+        {
+          "brand": "Tarte",
+          "product": "BB Tinted Treatment 12-Hour Primer Broad Spectrum SPF 30 Sunscreen"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Make No Mistake Foundation & Concealer Stick"
+        },
+        {
+          "brand": "Yves Saint Laurent",
+          "product": "All Hours Longwear Natural Matte Foundation"
+        },
+        {
+          "brand": "BECCA Cosmetics",
+          "product": "Skin Love Weightless Blur Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Ultra HD Invisible Cover Stick Foundation"
+        },
+        {
+          "brand": "Tarte",
+          "product": "Maracuja Hydrating Tinted Moisturizer"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dior Forever Skin Glow Foundation"
+        },
+        {
+          "brand": "MILK MAKEUP",
+          "product": "Sunshine Skin Tint SPF 30"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dior Forever Matte Foundation"
+        },
+        {
+          "brand": "HUDA BEAUTY",
+          "product": "#FauxFilter Full Coverage Matte Foundation"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "MicroSmooth Baked Powder Foundation"
+        },
+        {
+          "brand": "TOM FORD",
+          "product": "Traceless Soft Matte Foundation"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Foundation Stick"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Perfection Mist Airbrush Foundation"
+        },
+        {
+          "brand": "It Cosmetics",
+          "product": "Bye Bye Redness Neutralizing Color-Correcting Cream"
+        },
+        {
+          "brand": "Shiseido",
+          "product": "Synchro Skin Self-Refreshing Foundation SPF 30"
+        },
+        {
+          "brand": "La Mer",
+          "product": "The Soft Fluid Long Wear Foundation SPF 20"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Stay-Matte Sheer Pressed Powder"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Born This Way Pressed Powder Foundation"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Foundation SPF 15"
+        },
+        {
+          "brand": "MILK MAKEUP",
+          "product": "Blur Liquid Matte Foundation"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Silk Crème Oil Free Photo Edition Foundation"
+        },
+        {
+          "brand": "Charlotte Tilbury",
+          "product": "Light Wonder Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Blemish Rescue™ Salicylic Acid Loose Powder Foundation "
+        },
+        {
+          "brand": "Yves Saint Laurent",
+          "product": "Touche Eclat Le Teint Radiant Liquid Foundation"
+        },
+        {
+          "brand": "AMOREPACIFIC",
+          "product": "Color Control Cushion Compact Broad Spectrum SPF 50+"
+        },
+        {
+          "brand": "Too Faced",
+          "product": "Peach Perfect Comfort Matte Foundation – Peaches and Cream Collection"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "SKIN FEELS GOOD Skin Nourishing Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Moisture Surge CC Cream Hydrating Colour Corrector Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "NARS",
+          "product": "All Day Luminous Weightless Foundation"
+        },
+        {
+          "brand": "HOURGLASS",
+          "product": "Illusion® Hyaluronic Skin Tint"
+        },
+        {
+          "brand": "Dior",
+          "product": "Diorskin Forever Undercover Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "COMPLEXION RESCUE™ Hydrating Foundation Stick with Mineral SPF 25 "
+        },
+        {
+          "brand": "Tarte",
+          "product": "Amazonian Clay BB Tinted Moisturizer Broad Spectrum SPF 20 Sunscreen"
+        },
+        {
+          "brand": "MILK MAKEUP",
+          "product": "Flex Foundation Stick"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dreamskin Fresh & Perfect Cushion Broad Spectrum SPF 50"
+        },
+        {
+          "brand": "Yves Saint Laurent",
+          "product": "Touche Eclat All-In-One Glow Foundation"
+        },
+        {
+          "brand": "TOM FORD",
+          "product": "Traceless Foundation Stick"
+        },
+        {
+          "brand": "Charlotte Tilbury",
+          "product": "Magic Foundation"
+        },
+        {
+          "brand": "Dior",
+          "product": "Diorskin Forever Perfect Matte Powder Foundation"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Matte Perfection Tinted Moisturizer"
+        },
+        {
+          "brand": "La Mer",
+          "product": "The Luminous Lifting Cushion Foundation SPF 20 + Refill"
+        },
+        {
+          "brand": "Laura Mercier",
+          "product": "Silk Crème Moisturizing Photo Edition Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Acne Solutions™ BB Cream SPF 40"
+        },
+        {
+          "brand": "Erborian",
+          "product": "BB Cream Tinted Moisturizer Broad Spectrum SPF20"
+        },
+        {
+          "brand": "Guerlain",
+          "product": "Lingerie De Peau Natural Perfection Foundation SPF 20"
+        },
+        {
+          "brand": "Josie Maran",
+          "product": "Vibrancy Argan Oil Foundation Fluid"
+        },
+        {
+          "brand": "Marc Jacobs Beauty",
+          "product": "Re(marc)able Full Cover Foundation Concentrate"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Weightless Powder Foundation"
+        },
+        {
+          "brand": "Anastasia Beverly Hills",
+          "product": "Stick Foundation"
+        },
+        {
+          "brand": "Wander Beauty",
+          "product": "Nude Illusion Liquid Foundation"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "Prime Time™ BB Tinted Primer Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "SEPHORA COLLECTION",
+          "product": "Matte Perfection Full Coverage Foundation"
+        },
+        {
+          "brand": "KEVYN AUCOIN",
+          "product": "Foundation Balm"
+        },
+        {
+          "brand": "Jouer Cosmetics",
+          "product": "Essential High Coverage Crème Foundation"
+        },
+        {
+          "brand": "Bobbi Brown",
+          "product": "Skin Long-Wear Fluid Powder Foundation SPF 20"
+        },
+        {
+          "brand": "Dr. Jart+",
+          "product": "Black Label Detox BB Beauty Balm"
+        },
+        {
+          "brand": "NUDESTIX",
+          "product": "Nudies Tinted Blur Stick"
+        },
+        {
+          "brand": "Guerlain",
+          "product": "L'Essentiel Natural Longwear Foundation SPF 20"
+        },
+        {
+          "brand": "Koh Gen Do",
+          "product": "Aqua Foundation"
+        },
+        {
+          "brand": "COOLA",
+          "product": "Rōsilliance™ Organic BB+ Cream SPF 30"
+        },
+        {
+          "brand": "Givenchy",
+          "product": "Matissime Velvet Radiant Mattifying Fluid Foundation SPF 20"
+        },
+        {
+          "brand": "Armani Beauty",
+          "product": "Crema Nuda Supreme Glow Reviving Tinted Moisturizer"
+        },
+        {
+          "brand": "KEVYN AUCOIN",
+          "product": "The Etherealist Foundation"
+        },
+        {
+          "brand": "Josie Maran",
+          "product": "Argan Matchmaker Serum Foundation"
+        },
+        {
+          "brand": "Wander Beauty",
+          "product": "Wanderlust Powder Foundation"
+        },
+        {
+          "brand": "MAKE UP FOR EVER",
+          "product": "Water Blend Face & Body Foundation"
+        },
+        {
+          "brand": "Shiseido",
+          "product": "Synchro Skin Self-Refreshing Custom Finish Powder Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Chubby in the Nude Foundation Stick"
+        },
+        {
+          "brand": "Dior",
+          "product": "Dreamskin Fresh & Perfect Cushion Broad Spectrum SPF 50 Refill"
+        },
+        {
+          "brand": "rms beauty",
+          "product": "\"Un\" Cover-Up Cream Foundation"
+        },
+        {
+          "brand": "Dr. Dennis Gross Skincare",
+          "product": "Instant Radiance Sun Defense Sunscreen Broad Spectrum SPF 40"
+        },
+        {
+          "brand": "LAWLESS",
+          "product": "Woke Up Like This Flawless Finish Foundation"
+        },
+        {
+          "brand": "Natasha Denona",
+          "product": "Foundation X+"
+        },
+        {
+          "brand": "Marc Jacobs Beauty",
+          "product": "Shameless Youthful-Look 24H Foundation SPF 25"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "I AM AN ORIGINAL GET STARTED® KIT Original Loose Mineral Foundation Customizable Set"
+        },
+        {
+          "brand": "boscia",
+          "product": "Skin Perfecting BB Cream Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "Shiseido",
+          "product": "Sports BB SPF 50+"
+        },
+        {
+          "brand": "lilah b.",
+          "product": "Marvelous Matte™ Crème Foundation"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Even Better Refresh™ Hydrating and Repairing Foundation"
+        },
+        {
+          "brand": "Antonym",
+          "product": "Skin Esteem Organic Liquid Foundation"
+        },
+        {
+          "brand": "Pretty Vulgar",
+          "product": "Bird's Nest Blurring Beauty Mousse CC Cream"
+        },
+        {
+          "brand": "Clinique",
+          "product": "Superbalanced Silk Makeup Broad Spectrum 15"
+        },
+        {
+          "brand": "Pretty Vulgar",
+          "product": "Cool AF Lava Water Foundation"
+        },
+        {
+          "brand": "Lancôme",
+          "product": "Bienfait Teinté Beauty Balm Sunscreen Broad Spectrum SPF 30"
+        },
+        {
+          "brand": "Antonym",
+          "product": "Certified Organic Baked Foundation"
+        },
+        {
+          "brand": "Benefit Cosmetics",
+          "product": "Hello Happy Soft Blur Foundation"
+        },
+        {
+          "brand": "Urban Decay Cosmetics",
+          "product": "Naked Skin Ultra Definition Pressed Finishing Powder"
+        },
+        {
+          "brand": "bareMinerals",
+          "product": "bareSkin® Pure Brightening Serum Foundation Broad Spectrum SPF 20"
+        }
+      ],
+      "exact_duplicate_excess": 0,
+      "exact_duplicate_members": 0
+    }
+  },
+  "clean_rows": 7441,
+  "excluded_rows": 0,
+  "exclusion_reasons": [],
+  "invalid_nonmissing_hex": 0,
+  "missing_hex": 0,
+  "exact_repeat_members": 8,
+  "annotation_rows": 5307,
+  "annotation_unique_swatch_keys": 5305,
+  "annotation_repeated_key_excess": 2,
+  "annotation_unmatched_rows": 0,
+  "annotated_observations": 5305,
+  "join_input_rows": 7441,
+  "join_output_rows": 7441,
+  "orphan_or_mismatched_foreign_keys": 0,
+  "transformations": [
+    "Whitespace collapsed; brand keys casefolded within source; no fuzzy or cross-source aliases.",
+    "Hex normalized; invalid colors become NULL; observations retained.",
+    "HSL lightness recomputed for both sources, 0–100 scale.",
+    "Ambiguous repeated 2018 records retained and flagged.",
+    "Naming annotations grouped by URL+image before validated one-to-one join.",
+    "All original fields preserved in original_json; source_row is a row reference, not an original shade ID."
+  ]
+}

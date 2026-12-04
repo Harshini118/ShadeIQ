@@ -1,0 +1,58 @@
+[
+  {
+    "file": "2018_shades.csv",
+    "url": "https://raw.githubusercontent.com/the-pudding/data/381c59b1f076e68d29c79542e5b3658713f63828/makeup-shades/shades.csv",
+    "commit": "381c59b1f076e68d29c79542e5b3658713f63828",
+    "bytes": 39845,
+    "sha256": "b1e625267e741461d4bfe555e82e9bc6857e1e036aa8f57ea7198bd3203f1783",
+    "downloaded_at_utc": "2026-12-03T23:53:26.688510+00:00"
+  },
+  {
+    "file": "2018_README.md",
+    "url": "https://raw.githubusercontent.com/the-pudding/data/381c59b1f076e68d29c79542e5b3658713f63828/makeup-shades/README.md",
+    "commit": "381c59b1f076e68d29c79542e5b3658713f63828",
+    "bytes": 6381,
+    "sha256": "3a83fb54a5f6fb37eadc9248cc5ebe8a3312bb68207e4a8b8747136ca8587b35",
+    "downloaded_at_utc": "2026-12-03T23:53:26.884378+00:00"
+  },
+  {
+    "file": "allShades.csv",
+    "url": "https://raw.githubusercontent.com/the-pudding/data/381c59b1f076e68d29c79542e5b3658713f63828/foundation-names/allShades.csv",
+    "commit": "381c59b1f076e68d29c79542e5b3658713f63828",
+    "bytes": 2334253,
+    "sha256": "2b2d72010426010c0d460a42b613ec83ce5e70f535fffe751849f05bd4fb87e5",
+    "downloaded_at_utc": "2026-12-03T23:53:27.262497+00:00"
+  },
+  {
+    "file": "allCategories.csv",
+    "url": "https://raw.githubusercontent.com/the-pudding/data/381c59b1f076e68d29c79542e5b3658713f63828/foundation-names/allCategories.csv",
+    "commit": "381c59b1f076e68d29c79542e5b3658713f63828",
+    "bytes": 1291356,
+    "sha256": "a98652527e5039e81b3cdf371f28c8c589e3b7bb0db8defd6d1ce96a4d92abc4",
+    "downloaded_at_utc": "2026-12-03T23:53:27.623467+00:00"
+  },
+  {
+    "file": "2021_README.md",
+    "url": "https://raw.githubusercontent.com/the-pudding/data/381c59b1f076e68d29c79542e5b3658713f63828/foundation-names/README.md",
+    "commit": "381c59b1f076e68d29c79542e5b3658713f63828",
+    "bytes": 30365,
+    "sha256": "471fb75b4d6b47ff59354f432aaf278afd3a8dfea2858e309779413885a4043a",
+    "downloaded_at_utc": "2026-12-03T23:53:27.826330+00:00"
+  },
+  {
+    "file": "allShades.R",
+    "url": "https://raw.githubusercontent.com/the-pudding/data/381c59b1f076e68d29c79542e5b3658713f63828/foundation-names/allShades.R",
+    "commit": "381c59b1f076e68d29c79542e5b3658713f63828",
+    "bytes": 5777,
+    "sha256": "6e35b7ce781a792966ce7f2c4649664b674a53054130e0e0979a1f69e18b4f2e",
+    "downloaded_at_utc": "2026-12-03T23:53:28.004869+00:00"
+  },
+  {
+    "file": "PUDDING_LICENSE",
+    "url": "https://raw.githubusercontent.com/the-pudding/data/381c59b1f076e68d29c79542e5b3658713f63828/LICENSE",
+    "commit": "381c59b1f076e68d29c79542e5b3658713f63828",
+    "bytes": 1067,
+    "sha256": "a58df16aff6b22eb6883936b6c9499aef4f3e1fee2d33c83eee5a36b8fef5bb6",
+    "downloaded_at_utc": "2026-12-03T23:53:28.233061+00:00"
+  }
+]

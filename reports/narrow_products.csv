@@ -1,0 +1,329 @@
+source_id,brand,product_id,product,market,shades,valid_swatches,span
+pudding_2021,Clinique,560548bdd8e5b058ba6dd56b,Almost Powder Makeup,United States,6,6,0.5882352941176379
+pudding_2021,Armani Beauty,0506389090078c80055712f6,Crema Nuda Supreme Glow Reviving Tinted Moisturizer,United States,5,5,5.686274509803923
+pudding_2021,NYX Professional Makeup,89f79ee2f242190505327e64,Stay Matte Powder Foundation,United States,5,5,5.686274509803923
+pudding_2018,IPSA,23b2b75b8c73045c45b15fb0,Liquid Foundation,Japan,6,6,6.2745098039215605
+pudding_2021,Armani Beauty,6a5233718e304eb2a95da51f,Designer Lift Smoothing Firming Full Coverage Foundation with SPF 20,United States,5,5,9.215686274509814
+pudding_2021,lilah b.,3b2a1a267bddc185f814e08d,Marvelous Matte™ Crème Foundation,United States,5,5,10.392156862745097
+pudding_2021,Almay,d80acbe39a478975d7f67e7e,Skin Perfecting Healthy Biome Makeup,United States,6,6,11.372549019607838
+pudding_2018,Dior,7178902bead13a9874a2b0fe,Diorskin Forever,Japan,6,6,11.568627450980387
+pudding_2021,Clinique,eaea477b34a88590e28a5299,Chubby in the Nude Foundation Stick,United States,6,6,11.960784313725497
+pudding_2018,Kuddy,cf0b1c1db6f3980e7baf48c0,Matte Wear,Nigeria,5,5,12.352941176470587
+pudding_2021,Dior,2f3c7034c573860dce2d4cb3,Diorskin Forever Perfect Matte Powder Foundation,United States,8,8,12.74509803921569
+pudding_2021,AMOREPACIFIC,77792bd9a8626baf58b8bc2f,Color Control Cushion Compact Broad Spectrum SPF 50+,United States,5,5,13.529411764705884
+pudding_2021,Pretty Vulgar,ff9c58352a5758e46b439a6f,Cool AF Lava Water Foundation,United States,5,5,14.509803921568626
+pudding_2021,Burt's Bees,b44838287ef0f87d34b6d67c,Mattifying Powder Foundation,United States,5,5,14.901960784313722
+pudding_2021,CoverGirl,b8515c0fe3696a8ed6b14d7a,Olay Simply Ageless Foundation,United States,8,8,15.294117647058826
+pudding_2018,Bharat & Doris,3ee01d5733c3aa237ac759dc,Liquid Foundation,India,7,7,15.490196078431367
+pudding_2018,Shiseido,30c33cce303658962b3d33ef,Synchro Skin,Japan,6,6,16.274509803921568
+pudding_2021,CoverGirl,3af1ffbd7d7a71ec4ec83afa,Simply Ageless 3-In-1 Liquid Foundation,United States,13,13,16.666666666666657
+pudding_2021,MAC,c7c33e539e5ba65efbae3a3f,Studio Waterweight SPF 30 Foundation,United States,16,16,17.450980392156872
+pudding_2018,Covergirl + Olay,5a60cebdfe7574092a07bb64,Simply Ageless,United States,12,12,18.627450980392155
+pudding_2018,Nykaa,33df74d6420fd7ad3b7978e0,SKINgenius,India,5,5,18.627450980392155
+pudding_2021,SEPHORA COLLECTION,2eb46f38f2563acc95479981,Perfection Mist Airbrush Foundation,United States,5,5,18.82352941176471
+pudding_2021,Armani Beauty,afb5ae0e0e58d84a5d5381c5,Luminous Silk Compact Powder Foundation,United States,8,8,19.215686274509807
+pudding_2021,MAKE UP FOR EVER,dd47a257e4009a7c70d80d64,Water Blend Face & Body Foundation,United States,6,6,19.60784313725491
+pudding_2021,Physicians Formula,3cfaee92924cd81d2758ea48,NF Sheer Line Of Defense Foundation SPF 30,United States,5,5,20.196078431372555
+pudding_2021,Dermablend,f451fb736ef18eb2228ea20d,Quick Fix Body Foundation Stick,United States,8,8,20.39215686274511
+pudding_2021,HOURGLASS,c8718ef5be3bef1f154d6aa5,Illusion® Hyaluronic Skin Tint,United States,12,12,20.39215686274511
+pudding_2021,Koh Gen Do,f087f118df792199cc080608,Aqua Foundation,United States,10,10,21.176470588235297
+pudding_2021,jane iredale,f8609e495ba58438650ddb0f,Liquid Minerals A Foundation,United States,13,13,21.37254901960784
+pudding_2018,Maybelline,7e963d5cb2fcfa63b6bc067c,Fit Me Matte,India,14,14,21.5686274509804
+pudding_2021,Clinique,9bf81c5fe19177f41d07dbdc,Superbalanced Makeup,United States,11,11,21.764705882352942
+pudding_2021,Antonym,513aa031eeacf37f21a29970,Skin Esteem Organic Liquid Foundation,United States,6,6,21.96078431372549
+pudding_2021,It Cosmetics,8a00a11fefc4a480cb42e90e,CC+ Cream Oil-Free Matte with SPF 40,United States,14,14,22.352941176470587
+pudding_2021,Tarte,ed46c8b65ea3e1575b16d967,Amazonian Clay BB Tinted Moisturizer Broad Spectrum SPF 20 Sunscreen,United States,6,6,22.74509803921569
+pudding_2021,W3LL PEOPLE,4ab7c800cba9e3f05a3fe7c9,Bio Base Pressed Foundation,United States,6,6,23.137254901960787
+pudding_2021,BLK/OPL,76e75709be4966ab573c6997,Pore Perfecting Liquid Foundation,United States,11,11,24.117647058823536
+pudding_2021,It Cosmetics,5865a28553300c86c3d6f6eb,Bye Bye Foundation Powder,United States,6,6,24.509803921568626
+pudding_2021,Revlon,b3fda416b4cfe176de2548ed,ColorStay Makeup For Combo/Oily Skin,United States,16,16,25.686274509803923
+pudding_2021,BECCA Cosmetics,fbcfaeaa92fd63c1d1ae9575,Skin Love Weightless Blur Foundation,United States,6,6,26.078431372549016
+pudding_2021,Clinique,957e9a399efd4cb5a02e96e2,Superpowder Double Face Makeup,United States,6,6,26.07843137254902
+pudding_2021,Revlon,a33fb8b5af9ccbbefe6622bf,ColorStay Light Cover Liquid Foundation,United States,7,7,26.07843137254902
+pudding_2021,Makeup Revolution,e7eb11cc0a776914895bdb15,Conceal & Define Satte Matte Powder Foundation,United States,12,12,26.470588235294116
+pudding_2021,BLK/OPL,fb85879018a5acf164825e78,TRUE COLOR Pore Perfecting Crème Powder Foundation,United States,8,8,27.05882352941176
+pudding_2021,CoverGirl,a0d01d5406d6c90494996f46,Full Spectrum Matte Ambition All Day Foundation,United States,13,13,27.254901960784313
+pudding_2021,Physicians Formula,9f0e84b22d6ee71727d55be6,Silk Foundation Elixir,United States,7,7,27.254901960784316
+pudding_2021,Guerlain,2f5b4353af4ed6766266d59b,Lingerie De Peau Natural Perfection Foundation SPF 20,United States,14,14,27.84313725490197
+pudding_2021,BLK/OPL,e627d467b30f655839eb5762,TRUE COLOR Skin Perfecting Stick Foundation SPF 15,United States,12,12,28.03921568627451
+pudding_2021,BLK/OPL,01588a239388f02054c2d827,TRUE COLOR Mineral Matte Crème Powder Foundation SPF 15,United States,11,11,28.03921568627451
+pudding_2018,Kate,bb0374c861a562dd8a14622b,Secret Skin Maker Zero,Japan,6,6,28.235294117647058
+pudding_2018,NARS,33b297cac45596d6e7cf0544,Velvet Matte,Japan,13,13,28.823529411764703
+pudding_2021,W3LL PEOPLE,b03aeae39538b1ead95ff9c8,Narcissist Foundation Stick,United States,8,8,28.823529411764703
+pudding_2021,Charlotte Tilbury,f9daa781bc58c058ed652cef,Light Wonder Foundation,United States,12,12,29.01960784313726
+pudding_2018,RMK,afc270e3e40d2db0d3f07e7b,RMK Liquid,Japan,9,9,29.019607843137265
+pudding_2021,NARS,a831a63547007345fcc4ab78,Pure Radiant Tinted Moisturizer Broad Spectrum SPF 30,United States,10,10,29.2156862745098
+pudding_2018,Trim & Prissy,c61e4a36ffa73a8e42d67d95,Flawless Finish,Nigeria,6,6,29.2156862745098
+pudding_2021,NUDESTIX,f806a5079b3673892a0fbf02,Nudies Tinted Blur Stick,United States,10,10,29.411764705882362
+pudding_2021,KEVYN AUCOIN,962ea77b117a3c5c746b9e60,The Etherealist Foundation,United States,16,16,29.80392156862745
+pudding_2021,Clinique,a36c257f8d394a58998ecf4e,Even Better Refresh™ Hydrating and Repairing Foundation,United States,7,7,30.000000000000004
+pudding_2018,House of Tara,df1dc441a26cbabd55b83dd6,Oil Free,Nigeria,11,11,30.58823529411765
+pudding_2021,La Mer,3aa7f97f361e9013e9a49be7,The Luminous Lifting Cushion Foundation SPF 20 + Refill,United States,12,12,30.784313725490193
+pudding_2021,Shiseido,7bb62c2c2dce2aca48469af7,Synchro Skin Self-Refreshing Custom Finish Powder Foundation,United States,16,16,30.98039215686274
+pudding_2021,Clinique,c19c2bf04b4c1c16b395a02f,Acne Solutions™ BB Cream SPF 40,United States,5,5,30.98039215686275
+pudding_2021,Charlotte Tilbury,677920213a05e4efd2d593ca,Magic Foundation,United States,20,20,31.176470588235297
+pudding_2021,SEPHORA COLLECTION,a66662a81e88422abd0b26c9,Make No Mistake Foundation & Concealer Stick,United States,13,13,31.176470588235304
+pudding_2021,bareMinerals,2b5dcd7b5647465db708c64f,Matte Loose Powder Mineral Foundation SPF 15,United States,30,30,31.372549019607845
+pudding_2021,Almay,1f7809aad85d0571d1b0a193,Smart Shade Skintone Matching Makeup,United States,6,6,31.764705882352935
+pudding_2021,Tarte,5e63aa13f6df36b86fb5f10b,Amazonian Clay Full Coverage Airbrush Foundation,United States,7,7,31.764705882352942
+pudding_2021,Yves Saint Laurent,3173eb805fd3634af7596db7,Touche Eclat Le Teint Radiant Liquid Foundation,United States,29,29,31.960784313725505
+pudding_2018,Hegai and Ester,7b70a3775636cb27c708c249,Photo Perfect,Nigeria,10,10,32.54901960784314
+pudding_2021,Dior,c4f0121b320275623aae6d13,Dior Forever Skin Glow Foundation,United States,24,24,32.54901960784315
+pudding_2021,Dior,e1fb56caa18415aeddc76da3,Dior Forever Matte Foundation,United States,28,28,32.54901960784315
+pudding_2021,Wander Beauty,205319de2227a2dc3f55c520,Nude Illusion Liquid Foundation,United States,12,12,32.94117647058823
+pudding_2021,ULTA,7ad83be2727d3a59a9995076,Mineral Powder Foundation,United States,12,12,32.94117647058824
+pudding_2018,Black Opal,e06b4283ad89ce7c224c0038,True Color,United States,12,12,33.13725490196079
+pudding_2021,Estée Lauder,78e9a6b5b994eeca455b9a35,Double Wear Maximum Cover Camouflage Makeup for Face and Body SPF 15,United States,15,15,33.33333333333333
+pudding_2021,It Cosmetics,edd4399bf22f0d14bf78c9bd,Bye Bye Lines Sheer Liquid Foundation,United States,5,5,33.52941176470588
+pudding_2021,Hynt Beauty,bc093e771cae114f29ed6bcb,Encore Pressed Powder Foundation,United States,7,7,33.529411764705884
+pudding_2021,SEPHORA COLLECTION,0ab5f86bd50d57db409d75ee,Matte Perfection Powder Foundation,United States,35,35,33.52941176470589
+pudding_2018,Addiction,4e3b2651c66dbf4e86363510,The Foundation,Japan,17,17,33.725490196078425
+pudding_2018,Elsas Pro,ab2c8d103007704f82e15a0b,Full Coverage,Nigeria,11,11,33.92156862745099
+pudding_2021,Tarte,8a4860731d1c49a3a6074d5e,Travel Size Face Tape Foundation,United States,6,6,34.11764705882353
+pudding_2021,Ofra Cosmetics,25594bee98b2393923058838,Absolute Cover Foundation,United States,16,16,34.117647058823536
+pudding_2021,Wet n Wild,b54f73abe87bf99dcb1b1961,Photo Focus Dewy Foundation,United States,14,14,34.11764705882354
+pudding_2021,Dior,f4fb2f834a4c0f87647251dd,Dior Airflash Spray Foundation,United States,25,25,34.50980392156863
+pudding_2021,KEVYN AUCOIN,309b521393439e8c07ed354f,Stripped Nude Skin Tint,United States,10,10,34.901960784313715
+pudding_2021,L'Oréal,48ff03746adae2ee8a75672e,Infallible 24HR Fresh Wear Foundation In A Powder,United States,12,12,36.07843137254902
+pudding_2021,Guerlain,f447f69e5d4da42f098b89d0,L'Essentiel Natural Longwear Foundation SPF 20,United States,30,30,36.66666666666667
+pudding_2021,Armani Beauty,79f0e169b996b7ec8f351ce7,Power Fabric Longwear High Cover Foundation SPF 25,United States,30,30,37.058823529411754
+pudding_2021,SEPHORA COLLECTION,d971acb64f7bd65f773c68ce,Matte Perfection Full Coverage Foundation,United States,22,22,37.25490196078431
+pudding_2021,MAKE UP FOR EVER,6b941ceb8675d9537051de4b,Matte Velvet Skin Blurring Powder Foundation,United States,30,30,37.254901960784316
+pudding_2021,Clinique,3359ed87d37efa4d1875f61d,Stay-Matte Sheer Pressed Powder,United States,14,14,37.25490196078432
+pudding_2018,Shu Uemera,2588963caa41dfaa701e89a3,Petal Skin Fluid,Japan,11,11,37.25490196078432
+pudding_2021,KEVYN AUCOIN,2f0d3506a411aab8592e72a2,Foundation Balm,United States,20,20,37.45098039215685
+pudding_2021,Josie Maran,6bd23b187421da32f030eaa6,Vibrancy Argan Oil Foundation Fluid,United States,7,7,37.45098039215686
+pudding_2018,Revlon,53ffdd960204ff1677b73407,ColorStay,United States,22,22,37.45098039215686
+pudding_2021,It Cosmetics,37c39c1d843aecef0417c839,Bye Bye Foundation Oil-Free Matte Full Coverage Moisturizer with SPF 50+,United States,12,12,37.6470588235294
+pudding_2021,ILIA,57d8249b44e791cb3c7eda3f,True Skin Serum Foundation,United States,18,18,38.03921568627451
+pudding_2021,bareMinerals,8bcd3c3a90033eb9f655ca59,I AM AN ORIGINAL GET STARTED® KIT Original Loose Mineral Foundation Customizable Set,United States,30,30,38.23529411764706
+pudding_2021,bareMinerals,ca1f0de4b7dedd9478b50b36,Blemish Rescue™ Salicylic Acid Loose Powder Foundation,United States,19,19,38.235294117647065
+pudding_2021,It Cosmetics,fc2514ad1bd518b636c3245a,Celebration Full Coverage Powder Foundation,United States,7,7,38.4313725490196
+pudding_2021,Givenchy,3f7436fb137f16aa96caf8e7,Matissime Velvet Radiant Mattifying Fluid Foundation SPF 20,United States,12,12,38.62745098039215
+pudding_2021,It Cosmetics,ef425056307fb132ed6ee3b5,Your Skin But Better CC+ Airbrush Perfecting Color Correcting Setting Powder,United States,7,7,38.62745098039215
+pudding_2021,Laura Mercier,c75c8160261e01950f7c1f8c,Silk Crème Oil Free Photo Edition Foundation,United States,16,16,38.62745098039215
+pudding_2021,Laura Mercier,4c7f8cbc608454e83d82ad97,Silk Crème Moisturizing Photo Edition Foundation,United States,16,16,38.62745098039215
+pudding_2021,Yves Saint Laurent,44cd4a1b69442026310c8972,Touche Eclat All-In-One Glow Foundation,United States,12,12,38.627450980392155
+pudding_2021,SEPHORA COLLECTION,d49afb731174fe1c65b18112,MicroSmooth Baked Powder Foundation,United States,8,8,38.62745098039216
+pudding_2021,Smashbox,3b671cbde01a4acdb450fb6d,Halo Fresh Setting & Perfecting Powder,United States,10,10,39.60784313725491
+pudding_2021,Laura Mercier,772e42c81503dcadd0b1dd74,Tinted Moisturizer Natural Skin Perfector Broad Spectrum SPF 30,United States,40,40,39.80392156862745
+pudding_2021,Essence,b36861c86ced541b5508cce9,Pretty Natural Hydrating Foundation,United States,15,15,39.80392156862746
+pudding_2021,Origins,5966582e5096e634353cb684,Pretty in Bloom™ SPF 20 Flower-Infused Long-Wear Foundation,United States,30,30,39.80392156862746
+pudding_2021,Jouer Cosmetics,dac04c2968c9097abec2bd3a,Essential High Coverage Crème Foundation,United States,50,50,40.0
+pudding_2021,Smashbox,3d4be92004a5a1a6b43f6af6,Primer + Foundation Customizable Set,United States,37,37,40.00000000000001
+pudding_2021,Laura Mercier,86a48cdef1215b2aa2bdd6a8,Smooth Finish Foundation Powder,United States,20,20,40.196078431372555
+pudding_2021,Laura Mercier,5d54d390a51208bd943c76c9,Flawless Lumière Radiance-Perfecting Foundation,United States,30,30,40.98039215686275
+pudding_2021,Almay,507f710f4e71de0213e2697d,Clear Complexion Make Myself Clear Makeup,United States,8,8,41.17647058823529
+pudding_2021,Clinique,8729cdb2c9694dfd50336f47,Superbalanced Silk Makeup Broad Spectrum 15,United States,7,7,41.17647058823529
+pudding_2021,Wet n Wild,f9758f7763ad9be0d5a07f1a,PhotoFocus Liquid Foundation,United States,18,18,41.17647058823529
+pudding_2021,ULTA,323b861380f35607fe46fadb,Adjustable Coverage Foundation,United States,20,20,41.37254901960783
+pudding_2021,Givenchy,23e5861fa404242d388697f1,Teint Couture Everwear 24H Foundation SPF 20,United States,30,30,41.372549019607845
+pudding_2021,Catrice,d76c9c5e05d938a94d295c09,True Skin Hydrating Foundation,United States,8,8,41.96078431372548
+pudding_2021,Lancôme,9755b3785ebc01fefd79dfc1,SKIN FEELS GOOD Skin Nourishing Foundation,United States,15,15,41.96078431372549
+pudding_2021,Estée Lauder,15ac0bbd8af423fffe3c443b,Double Wear Light Soft Matte Hydra Makeup,United States,20,20,42.15686274509804
+pudding_2021,L'Oréal,ee09bf6768e06e46203a3b9f,True Match Super-Blendable Foundation Makeup,United States,37,37,42.352941176470594
+pudding_2021,Juice Beauty,55bf061c3aa24aa3629a4871,PHYTO-PIGMENTS Flawless Serum Foundation,United States,13,13,42.549019607843135
+pudding_2021,Bite Beauty,cd08a4e4f0c8bf5620da6520,Changemaker Supercharged Micellar Foundation,United States,32,32,42.74509803921568
+pudding_2021,Tarte,51890df61f8b8ace682d8de9,BB Tinted Treatment 12-Hour Primer Broad Spectrum SPF 30 Sunscreen,United States,14,14,42.74509803921568
+pudding_2021,SEPHORA COLLECTION,d58ed5a2fde705260a98872d,Matte Perfection Tinted Moisturizer,United States,16,16,42.745098039215684
+pudding_2021,MAKE UP FOR EVER,62eaf0d9bd20b13175428b95,Ultra HD Invisible Cover Stick Foundation,United States,20,20,42.941176470588225
+pudding_2021,SEPHORA COLLECTION,aff0a36b3771f99af430df8a,Clean Glowing Skin Foundation,United States,20,20,42.94117647058823
+pudding_2021,Tarte,246918032c5106b7f2c9d3a4,Travel Size Babassu Foundcealer Skincare Foundation Broad Spectrum SPF 20,United States,6,6,42.94117647058824
+pudding_2021,jane iredale,06c576a9136ba62dd0a97935,PurePressed Base Mineral Foundation Refill,United States,26,26,43.33333333333332
+pudding_2021,NARS,6a3b3c2e1fbb95e55783f3fc,All Day Luminous Weightless Foundation,United States,7,7,43.33333333333334
+pudding_2021,MILK MAKEUP,658759888824d8c186be80a7,Blur Liquid Matte Foundation,United States,24,24,43.529411764705884
+pudding_2021,Wander Beauty,1611ec7c50a79a50fb2c68ed,Wanderlust Powder Foundation,United States,12,12,43.529411764705884
+pudding_2021,Makeup Revolution,96738c82793cbbffd2f9c7eb,Conceal & Hydrate Foundation,United States,8,8,43.72549019607843
+pudding_2021,Too Faced,169ec72982cd0e7a65a5dc80,Born This Way Undetectable Medium-to-Full Coverage Powder Foundation,United States,15,15,43.72549019607844
+pudding_2021,L'Oréal,aa9d52ec92785fab20981c76,Age Perfect Radiant Serum Foundation,United States,15,15,43.921568627450974
+pudding_2021,Bobbi Brown,03094711ec67a163db294891,Skin Weightless Powder Foundation,United States,12,12,43.92156862745098
+pudding_2021,KVD Vegan Beauty,9ed03fa6fea33d8c87f90e6e,Lock-It Powder Foundation,United States,26,26,43.92156862745098
+pudding_2021,Urban Decay Cosmetics,d8b7c5df18af3268417c81d1,All Nighter Liquid Full Coverage Foundation,United States,24,24,43.92156862745098
+pudding_2021,surratt beauty,18223686db0de22fc20dc950,Surreal Skin Foundation Wand,United States,14,14,43.92156862745098
+pudding_2021,Tarte,bcaf12aa532c89bcb5347c3e,SEA Water Foundation Broad Spectrum SPF 15,United States,36,36,44.11764705882353
+pudding_2021,Too Faced,9514810550125826d55d7caa,Peach Perfect Comfort Matte Foundation – Peaches and Cream Collection,United States,19,19,44.11764705882353
+pudding_2021,Charlotte Tilbury,cac0bf436e1212357d5110c3,Airbrush Flawless Longwear Foundation,United States,44,44,44.313725490196084
+pudding_2021,VDL,484122816587c197b8fdf075,Perfect Lasting Foundation,United States,18,18,44.70588235294117
+pudding_2021,It Cosmetics,9a09d4aeadbddcd5b63731aa,Celebration Foundation Illumination,United States,7,7,44.70588235294119
+pudding_2021,KVD Vegan Beauty,745c67d0a246197bf044bfb6,Lock-It Powder Foundation Refills,United States,26,26,44.90196078431373
+pudding_2021,Laura Mercier,a2eb9ba919a21b526cf9db0e,Tinted Moisturizer Broad Spectrum SPF 20 - Oil Free,United States,30,30,44.90196078431373
+pudding_2021,CoverGirl,0fd56890d493c8cb4493974c,TruBlend Matte Made Liquid Foundation,United States,36,36,45.09803921568627
+pudding_2021,L'Oréal,6bd33f79d04338efe4780dc7,True Match Lumi Healthy Luminous Makeup,United States,15,15,45.09803921568628
+pudding_2021,Perricone MD,4704afe0528a3644a15b1e85,No Makeup Foundation Serum Broad Spectrum SPF 20,United States,8,8,45.098039215686285
+pudding_2021,MAC,1102780285cb1ef72c9299fe,Studio Fix Powder Plus Foundation,United States,53,53,45.29411764705883
+pudding_2021,Benefit Cosmetics,a16060e439b3caba2f2b5c81,Hello Happy Velvet Powder Foundation,United States,12,12,45.882352941176464
+pudding_2021,Benefit Cosmetics,8dd74046e9f51144468fd8f5,Hello Happy Air Stick Foundation SPF 20,United States,12,12,45.88235294117647
+pudding_2021,Dior,f88f62bbfb6354cbd015c3ff,BACKSTAGE Face & Body Foundation,United States,40,40,45.88235294117647
+pudding_2021,Lancôme,9928d532b6da8c72304b4fed,Teint Idole Ultra Longwear Foundation Stick SPF 21,United States,12,12,45.88235294117647
+pudding_2018,Trim & Prissy,8564a3576f0d6e692bac1870,Hi - Def,Nigeria,7,7,45.88235294117647
+pudding_2021,Armani Beauty,024ea20c8c011bd3b26fa99f,Luminous Silk Perfect Glow Flawless Oil-Free Foundation,United States,54,54,45.88235294117648
+pudding_2021,LAWLESS,5276779cd46de62db221d0bc,Woke Up Like This Flawless Finish Foundation,United States,17,17,46.274509803921575
+pudding_2021,Wet n Wild,b40e0b7ecc0e7ad510e35c0c,PhotoFocus Stick Foundation,United States,15,15,46.274509803921575
+pudding_2021,bareMinerals,0cf433d7b0418582aded1b75,BarePRO™ 24 hour Longwear Liquid Foundation with Mineral SPF 20,United States,35,35,46.666666666666664
+pudding_2021,rms beauty,77ecd5e368c1ee6c4e70c3fa,"""Un"" Cover-Up Cream Foundation",United States,16,16,46.666666666666664
+pudding_2021,bareMinerals,f1ce870cda722e83b490295b,COMPLEXION RESCUE™ Tinted Moisturizer with Hyaluronic Acid and Mineral SPF 30,United States,20,20,46.66666666666668
+pudding_2021,J.Cat Beauty,4957f467b18e4d8662bd18ae,Skinsurance Max Coverage Silky Foundation,United States,16,16,46.86274509803921
+pudding_2021,MAC,8240a9e4dfa9eda772f6d529,Pro Longwear Nourishing Waterproof Foundation,United States,24,24,46.86274509803921
+pudding_2021,bareMinerals,23b83e51f9e80cf1e66e235a,COMPLEXION RESCUE™ Hydrating Foundation Stick with Mineral SPF 25,United States,20,20,46.86274509803921
+pudding_2021,MILK MAKEUP,4e54175eb822cab116ae7939,Flex Foundation Stick,United States,36,36,47.05882352941177
+pudding_2021,Too Faced,ae3edf3f715069b16dafee8b,Born This Way Pressed Powder Foundation,United States,25,25,47.25490196078432
+pudding_2021,HUDA BEAUTY,0b6cdea11b3681fb97d54e3d,#FauxFilter Skin Finish Buildable Coverage Foundation Stick,United States,39,39,47.450980392156865
+pudding_2021,Burt's Bees,a8a2f8f257f70956cf1464c4,Goodness Glows Liquid Foundation,United States,18,18,47.647058823529406
+pudding_2021,Natasha Denona,d92d4c1a4544c60157a5a5db,Face Glow Foundation,United States,12,12,47.64705882352942
+pudding_2021,Tarte,1eebac7f5d9710dd45854429,Maracuja Hydrating Tinted Moisturizer,United States,26,26,47.64705882352942
+pudding_2021,bareMinerals,1590fb582ec9e51080b1ed64,ORIGINAL Liquid Mineral Foundation Broad Spectrum SPF 20,United States,30,30,47.64705882352942
+pudding_2021,Dermablend,93607aca982965f82d330415,Cover Creme Full Coverage Foundation,United States,20,20,47.843137254901954
+pudding_2021,Natasha Denona,8342c513fdfecf829560b8b5,Transformatte Pore Vanishing Matte Foundation,United States,35,35,47.843137254901954
+pudding_2021,Shiseido,11b2ca90274b786758618f73,Synchro Skin Self-Refreshing Foundation SPF 30,United States,30,30,47.843137254901954
+pudding_2021,HOURGLASS,56b950f441cdcfff8843f61d,Veil Fluid Makeup,United States,11,11,47.84313725490196
+pudding_2021,Natasha Denona,71971c644099cd9dea103027,Foundation X+,United States,36,36,47.84313725490196
+pudding_2021,Revlon,0518d77d114ab97cc87d985c,ColorStay Makeup For Normal/Dry Skin,United States,15,15,47.84313725490196
+pudding_2021,jane iredale,60f7276f640977a1bd5e282d,Beyond Matte Liquid Foundation,United States,18,18,47.84313725490196
+pudding_2021,Clinique,4f71aaad5de49e4617630c5a,Even Better Glow Light Reflecting Makeup Broad Spectrum SPF 15,United States,26,26,48.23529411764706
+pudding_2021,Elcie Cosmetics,aa1f84fcd681469a89bb75d3,Micro Silque Foundation,United States,12,12,48.4313725490196
+pudding_2021,rms beauty,639dbbc34642c3d3dd34bffc,"""Un"" Cover-up Concealer",United States,16,16,48.4313725490196
+pudding_2021,MAKE UP FOR EVER,a94f0d8a1a193573bc005632,Reboot Active Care Revitalizing Foundation,United States,24,24,48.431372549019606
+pudding_2021,florence by mills,e5ca3987a0e9406ecb6df38d,Like a Light Skin Tint,United States,15,15,48.823529411764696
+pudding_2021,J.Cat Beauty,f10df6b711c2fff9adf181c8,Aquasurance Compact Foundation,United States,13,13,48.8235294117647
+pudding_2021,Smashbox,cedd44d4c36f85d4212fbbc3,Studio Skin 24 Hour Full Coverage Waterproof Foundation,United States,38,38,48.82352941176471
+pudding_2021,Bobbi Brown,224fe2ac43cba15e36143a95,Skin Long-Wear Fluid Powder Foundation SPF 20,United States,28,28,49.607843137254896
+pudding_2021,Dermablend,84240b47230bc57cfd380788,Smooth Liquid Camo Foundation,United States,14,14,49.6078431372549
+pudding_2021,TOM FORD,034d8905d73c2083be1ed188,Traceless Soft Matte Foundation,United States,40,40,49.80392156862745
+pudding_2021,Au Naturale,e2a3b520a09eac7612eb91e5,Creme Starter Kit,United States,5,5,50.000000000000014
+pudding_2021,LORAC,d529fab4bdd26e1cf552f755,PRO Soft Focus Longwear Foundation,United States,25,25,50.19607843137255
+pudding_2021,bareMinerals,7d9fe171e7110dc3be969a56,BAREPRO Longwear Powder Foundation,United States,35,35,50.39215686274509
+pudding_2021,Revlon,25877867d8d103985c599d62,ColorStay Full Cover Foundation,United States,12,12,50.58823529411765
+pudding_2018,bareMinerals,aef42f3a6a7dc3fa7d1343be,barePRO,United States,29,29,50.58823529411765
+pudding_2021,MAC,d9ff3875c0ba04f7279380d8,Studio Fix Soft Matte Foundation Stick,United States,29,29,50.78431372549019
+pudding_2021,MAKE UP FOR EVER,fc994328c4821560a2cd951a,Ultra HD Invisible Cover Foundation,United States,50,50,50.7843137254902
+pudding_2021,Maybelline,46566ecf2eee3412b70f12d7,SuperStay Full Coverage Powder Foundation,United States,12,12,50.78431372549021
+pudding_2021,Urban Decay Cosmetics,eea72fd861e13bdc9bdbef09,Stay Naked The Fix Powder Foundation,United States,24,24,50.98039215686275
+pudding_2021,Bobbi Brown,d59bcfa7ecd396dbfdc47f43,Skin Long-Wear Weightless Foundation SPF 15,United States,42,42,51.1764705882353
+pudding_2021,Au Naturale,c62c0cca7fe5fb1ba48f1f58,Zero Gravity C2P Foundation,United States,15,15,51.56862745098039
+pudding_2021,Estée Lauder,0e01033ca3dc1b1d71db27a1,Double Wear Stay In Place Matte Powder Foundation,United States,41,41,51.568627450980394
+pudding_2021,bareMinerals,63454fc3e4a7523e13ad2288,BAREPRO Performance Wear Liquid Foundation Broad Spectrum SPF 20,United States,33,33,51.568627450980394
+pudding_2021,bareMinerals,01e700762ce71ff2d60d9cb9,BAREPRO Performance Wear Powder Foundation,United States,35,35,51.568627450980394
+pudding_2021,SEPHORA COLLECTION,b0ed7bfac72442883520a047,Best Skin Ever Liquid Foundation,United States,50,50,51.76470588235294
+pudding_2021,Yves Saint Laurent,aab36192a413cd7c47c95b75,All Hours Longwear Natural Matte Foundation,United States,39,39,51.76470588235294
+pudding_2021,COVER FX,1c139c10a1d56d3a715ecd64,Pressed Mineral Foundation,United States,40,40,51.96078431372548
+pudding_2021,Milani,c11cce2ec788eab87d16903d,Conceal + Perfect 2-in-1 Foundation + Concealer,United States,24,24,51.96078431372548
+pudding_2021,HOURGLASS,dd4127e4536047678f4dcf77,Immaculate Liquid Powder Foundation,United States,22,22,52.156862745098046
+pudding_2021,Clinique,37f2e35c7157001a809e0d67,Stay Matte Oil-Free Makeup,United States,20,20,52.35294117647057
+pudding_2021,Dior,3af61b9082728d592731b19e,Diorskin Forever Undercover Foundation,United States,20,20,52.74509803921568
+pudding_2021,ULTA,629fed18acc5c9eadf3cb9b4,Youthful Glow Foundation Serum Drops,United States,25,25,52.94117647058823
+pudding_2021,L.A. Girl,b9edfda856591054abcdd642,Pro.Matte Foundation,United States,16,16,53.13725490196079
+pudding_2021,bareMinerals,2e00534b503a6bcf72f60af1,Complexion Rescue Hydrating Foundation Stick Broad Spectrum SPF 25,United States,20,20,53.13725490196079
+pudding_2021,Makeup Revolution,2172f92d75ccf3fbeb914597,Fast Base Stick Foundation,United States,9,9,53.33333333333333
+pudding_2021,Benefit Cosmetics,40e2ce7f451ce1c9143d2f17,Hello Happy Flawless Brightening Foundation SPF 15,United States,12,12,53.52941176470587
+pudding_2021,Clinique,ff046a7cc078790ddf1e2ab3,Beyond Perfecting Powder Foundation + Concealer,United States,13,13,53.529411764705884
+pudding_2021,Clinique,93e5beee33ebbc92a2f4c751,Acne Solutions Liquid Makeup,United States,16,16,53.529411764705884
+pudding_2021,CoverGirl,03e0d6ae0813696d727c41ef,Clean Fresh Skin Milk Foundation,United States,14,14,53.92156862745098
+pudding_2021,Urban Decay Cosmetics,2da7910e67cf9d077b5acda9,Stay Naked Weightless Liquid Foundation,United States,50,50,53.92156862745098
+pudding_2021,COVER FX,f0967fec8571725a6ad3198d,Natural Finish Foundation,United States,40,40,54.31372549019608
+pudding_2021,HOURGLASS,e5ad91febd022dd7d1809fed,Vanish Seamless Finish Foundation Stick,United States,32,32,54.50980392156862
+pudding_2021,HOURGLASS,d60edf13c9987c1c58455a86,Vanish Seamless Finish Liquid Foundation,United States,32,32,54.50980392156862
+pudding_2021,Tarte,4c01b19d1661c1b8bfffddaf,Amazonian Clay Full Coverage Foundation SPF 15,United States,40,40,54.50980392156863
+pudding_2018,Iman,b5d97c5c500db4e1a89322b5,Second to None,United States,8,8,54.70588235294117
+pudding_2021,Dermablend,fa88b66e3b3e8aa76559fffb,Flawless Creator Liquid Foundation Drops,United States,20,20,54.705882352941174
+pudding_2021,FLOWER Beauty,d10b14c57bf4e32b43719a7e,Light Illusion Liquid Foundation,United States,11,11,54.705882352941174
+pudding_2021,Kosas,073662f39f18f3626187c14e,Tinted Face Oil Foundation,United States,16,16,54.705882352941174
+pudding_2021,ULTA,f177d109095bdb17855e469d,Moisturizing Foundation Stick,United States,23,23,54.705882352941174
+pudding_2021,Bobbi Brown,c9a210c7d783bcb4c93730bb,Skin Foundation SPF 15,United States,25,25,54.90196078431372
+pudding_2021,NYX Professional Makeup,33a2689e9ff65c3fc4dc2849,Can't Stop Won't Stop Foundation,United States,39,39,54.90196078431372
+pudding_2021,NARS,e0eefc6faabcae8cc1d6fa67,Natural Radiant Longwear Foundation,United States,34,34,54.90196078431373
+pudding_2021,Tarte,edbe68349e0dd56893642cc8,Double Duty Beauty Shape Tape Pressed Powder,United States,19,19,54.90196078431373
+pudding_2021,L'Oréal,13578d56f423405c8f6f4c53,Infallible Pro-Glow Foundation,United States,12,12,55.09803921568628
+pudding_2021,Givenchy,60527db5ac5e96870d3b719e,Teint Couture City Balm Radiant Perfecting Skin Tint SPF 25,United States,14,14,55.68627450980392
+pudding_2021,SEPHORA COLLECTION,4b17dd19c21af6fc7508848d,10 Hour Wear Perfection Foundation,United States,60,60,55.68627450980392
+pudding_2021,ColourPop,7c6ed8f3121253d30dd598ac,Pretty Fresh Foundation,United States,42,42,55.882352941176464
+pudding_2018,MAC,b746e4c001025777436d622f,Studio Fix,United States,42,42,55.882352941176464
+pudding_2021,NUDESTIX,eec955abe97c814564b35dc5,Tinted Cover Foundation,United States,14,14,55.882352941176464
+pudding_2021,ILIA,5a4692fd084ce09bbfde24a0,Super Serum Skin Tint SPF 40 Foundation,United States,18,18,55.88235294117647
+pudding_2021,The Ordinary,5117b78f2561d40f6ce6f529,Serum Foundation,United States,21,21,56.078431372549026
+pudding_2021,Milani,0475d5811b1779eb84188790,Conceal + Perfect Smooth Finish Cream-To-Powder Foundation,United States,22,22,56.27450980392156
+pudding_2021,The Ordinary,8821765dbf917ee0c4e29365,Coverage Foundation,United States,21,21,56.27450980392157
+pudding_2021,Urban Decay Cosmetics,2696bb8df82019c9a951e930,Hydromaniac Glowy Tinted Hydrator Foundation,United States,12,12,56.274509803921575
+pudding_2021,Bobbi Brown,a27a34ec46489c5ece2d0a45,Skin Foundation Stick,United States,30,30,56.470588235294116
+pudding_2018,L'Oréal,00b23a9d616b1b9512f3f4c5,True Match,India,14,14,56.470588235294116
+pudding_2021,bareMinerals,546f29809acf5166f30c8305,Matte Foundation Broad Spectrum SPF 15,United States,30,30,56.47058823529412
+pudding_2021,bareMinerals,d415fd03eebca07cb5c52cdf,ORIGINAL Foundation Broad Spectrum SPF 15,United States,30,30,56.47058823529412
+pudding_2021,FENTY BEAUTY by Rihanna,65c26898c8b6d048457c9255,Pro Filt'r Hydrating Longwear Foundation,United States,50,50,56.66666666666667
+pudding_2021,Makeup Revolution,7ecef52fb451c01fa444c288,Conceal & Glow Foundation,United States,8,8,56.86274509803921
+pudding_2021,UOMA Beauty,e903a89891865b09eccdc823,Say What?! Foundation,United States,51,51,56.86274509803921
+pudding_2021,COVER FX,bae1fc34bab02b87da4b80e1,Power Play Foundation,United States,40,40,57.25490196078431
+pudding_2021,Gucci,08dceeae01d75250829aed53,Fluide De Beauté Fini Naturel - Natural Finish Fluid Foundation,United States,40,40,57.450980392156865
+pudding_2021,MAKE UP FOR EVER,b778077dc8862309612eaff3,Matte Velvet Skin Full Coverage Foundation,United States,40,40,57.647058823529406
+pudding_2021,Estée Lauder,8ba3894201d24999c0ef581c,Double Wear Stay-in-Place Makeup,United States,56,56,58.0392156862745
+pudding_2021,It Cosmetics,9fa0f58935c1ec7ae4e29d76,CC+ Cream with SPF 50+,United States,12,12,58.0392156862745
+pudding_2021,It Cosmetics,5a3af495ad3350c812ed49f9,CC+ Cream Illumination SPF 50+,United States,12,12,58.0392156862745
+pudding_2021,It Cosmetics,87dc89b5512a45aa728aec48,Bye Bye Foundation Full Coverage Moisturizer with SPF 50+,United States,12,12,58.0392156862745
+pudding_2021,Rare Beauty by Selena Gomez,01141e14079ccd8b52ada1fe,Liquid Touch Weightless Foundation,United States,48,48,58.23529411764706
+pudding_2021,Lancôme,0d9cf9fa97686631d8406561,Dual Finish Multi-Tasking Lightweight Pressed Powder Foundation,United States,25,25,58.62745098039214
+pudding_2021,Armani Beauty,1ac2684f36647875af2dccba,Neo Nude Foundation,United States,24,24,58.627450980392155
+pudding_2021,FENTY BEAUTY by Rihanna,e05047cd9c4aeb85f5786bca,Pro Filt'r Soft Matte Longwear Foundation,United States,50,50,58.627450980392155
+pudding_2021,Too Faced,86edf6b5245175512baabb19,Born This Way Matte 24 Hour Foundation,United States,35,35,58.62745098039216
+pudding_2021,Clinique,d5c7f8f318a497c7c9502bcb,Beyond Perfecting Foundation + Concealer,United States,36,36,58.8235294117647
+pudding_2021,HUDA BEAUTY,b79832dc044ded2cb1c1fdc4,#FauxFilter Full Coverage Matte Foundation,United States,30,30,59.01960784313725
+pudding_2021,Maybelline,ee3cedec4008a8ff70de48af,Dream Urban Cover Flawless Coverage Foundation SPF 50,United States,16,16,59.21568627450981
+pudding_2021,Maybelline,6458314172cba04a22a9f055,Super Stay Full Coverage Foundation,United States,23,23,59.803921568627445
+pudding_2021,ULTA,ee408e186174534bb15090e0,Effortless Effect Foundation,United States,26,26,59.803921568627445
+pudding_2021,COVER FX,202268df23324359cbf3cad3,Custom Cover Drops,United States,24,24,59.80392156862746
+pudding_2021,Pacifica,d8f7bc6bf07ab8be02690f12,Alight Clean Foundation,United States,24,24,59.80392156862746
+pudding_2021,ULTA,15ae50f891c8a409cc703e98,Velvet Matte Longwear Foundation,United States,26,26,60.0
+pudding_2021,Estée Lauder,4ec9f02fd12e0f482d160425,Futurist Hydra Rescue Moisturizing Makeup SPF 45,United States,28,28,60.19607843137254
+pudding_2021,Morphe,b175af38e0c8fbd3d7e7cade,Morphe 2 Hint Hint Skin Tint,United States,20,20,60.3921568627451
+pudding_2018,Make Up For Ever,1afddab087d0bbb2de78a3f7,Ultra HD,United States,40,40,60.392156862745104
+pudding_2021,L.A. Girl,75d50ee66132f6c5dc8da8a0,Pro Coverage Liquid Foundation,United States,9,9,60.58823529411764
+pudding_2021,PÜR,4101266cdd498b7373139167,4-In-1 Foundation Stick,United States,22,22,60.588235294117645
+pudding_2021,TOM FORD,47a58f62cdbb2448f3eb911f,Traceless Foundation Stick,United States,39,39,60.58823529411765
+pudding_2021,BECCA Cosmetics,50623a17952a76668217e389,Ultimate Coverage 24 Hour Foundation,United States,42,42,60.784313725490186
+pudding_2021,Tarte,cd4183c76be1e46c786e9890,Face Tape Foundation,United States,49,49,60.98039215686274
+pudding_2021,Too Faced,db2d59bcb0a2dfba6593ef13,Born This Way Foundation,United States,35,35,61.1764705882353
+pudding_2021,Laura Mercier,f7ac608c903dd768182d61f0,Flawless Fusion Ultra-Longwear Foundation,United States,30,30,61.568627450980394
+pudding_2021,Clinique,5bc7f287c39081b75812b2e6,Even Better Makeup Broad Spectrum SPF 15,United States,55,55,61.5686274509804
+pudding_2021,Exa,0b8e0ad6634a17500aaaeb6f,High Fidelity Foundation,United States,43,43,61.764705882352935
+pudding_2021,NARS,2d69b06ab0fbd413a6a78536,Soft Matte Complete Foundation,United States,34,34,63.13725490196077
+pudding_2018,Bobbi Brown,3bbe239bafdf492ef0957675,Skin Long-Wear,United States,30,30,63.13725490196078
+pudding_2021,Too Faced,d4bb0c81692420fe2f6fc177,Born This Way Undetectable Medium-to-Full Coverage Foundation,United States,30,30,63.13725490196079
+pudding_2021,Dermablend,c8a708ed22b2233427072c78,Leg and Body Makeup,United States,12,12,63.33333333333333
+pudding_2018,Estée Lauder,86e244ff22c7d4b950de6fac,Double Wear,United States,42,42,63.529411764705884
+pudding_2021,MAC,f22f9823395ff3c42d94e05b,Studio Fix Fluid SPF 15 Foundation,United States,63,63,63.529411764705884
+pudding_2021,Smashbox,30a1606191bc45e9983151b7,Studio Skin 24 Hour Oil-Free Hydra Foundation,United States,32,32,63.92156862745098
+pudding_2021,It Cosmetics,1708835dbad51cae8df8a614,Your Skin But Better Foundation + Skincare,United States,40,40,64.11764705882352
+pudding_2021,KVD Vegan Beauty,570d6cadfcd9593e647b091c,Lock-It Foundation,United States,44,44,64.50980392156862
+pudding_2021,NYX Professional Makeup,052352f1ab89b8717acd7353,Total Control Pro Drop Foundation,United States,30,30,64.70588235294117
+pudding_2021,Tarte,c717739679fae9fd20e739d3,Babassu Foundcealer Skincare Foundation Broad Spectrum SPF 20,United States,30,30,64.70588235294117
+pudding_2021,SMITH & CULT,ac46f106c1d5295f245c8756,Veiled Threat Weightless Micro-Blurring Foundation,United States,42,42,65.09803921568628
+pudding_2021,PÜR,18ab1f2a5711eb19f13806b0,4-in-1 Pressed Mineral Powder Foundation SPF 15,United States,26,26,66.07843137254902
+pudding_2021,Juvia's Place,d0f24b7570b45c0b307d0f93,I Am Magic Foundation,United States,42,42,66.27450980392157
+pudding_2021,NYX Professional Makeup,e5969d682558ccc3b6cfb805,Born To Glow Naturally Radiant Foundation,United States,45,45,66.47058823529412
+pudding_2021,PÜR,4a0cd61b6c89ddef139dce02,4-In-1 Love Your Selfie Longwear Foundation & Concealer,United States,39,39,66.86274509803921
+pudding_2018,Laws of Nature,adf0fac83e2daecf868b061c,Foxy Finish,United States,17,17,66.86274509803923
+pudding_2021,NARS,b3684cf4672a6ded379d626f,Sheer Glow Foundation,United States,34,34,66.86274509803923
+pudding_2021,L'Oréal,f5ffc88e5ca3f6ed8416ecba,Infallible Fresh Wear 24HR Foundation,United States,40,40,67.25490196078431
+pudding_2021,e.l.f. Cosmetics,9e06e67340bc9dacfde7b0d3,Flawless Finish Foundation,United States,26,26,67.64705882352939
+pudding_2018,Black Up,4aad81bc3cd28991463c340e,Matifying Fluid,United States,18,18,67.6470588235294
+pudding_2021,Maybelline,9765aaccd3a39abc1f0820dd,Fit Me Matte + Poreless Liquid Foundation,United States,40,40,67.84313725490195
+pudding_2021,FENTY BEAUTY by Rihanna,90fa91ce59220129cfc4fab5,Pro Filt'r Soft Matte Powder Foundation,United States,50,50,67.84313725490196
+pudding_2021,Maybelline,d645e1d1c7be97708fa0ae96,Dream Radiant Liquid Foundation,United States,14,14,67.84313725490196
+pudding_2021,Lancôme,2376d020df41b6e44ecf5e83,Rénergie Lift Makeup Lightweight Liquid Foundation SPF 27,United States,25,25,68.43137254901961
+pudding_2021,La Mer,d0b3eaecb00c4e1aaa35f2a5,The Soft Fluid Long Wear Foundation SPF 20,United States,27,27,68.82352941176471
+pudding_2018,Beauty Bakerie,bb7a6af29eccda0edc20efda,#1 CAKE MIX,United States,30,30,69.80392156862746
+pudding_2021,PAT McGRATH LABS,13b84f0781d75297a2aab058,Sublime Perfection Foundation,United States,36,36,69.80392156862746
+pudding_2021,ZOEVA,1e4427410af1802edd22e329,Authentik Skin Natural Luminous Foundation,United States,43,43,70.19607843137254
+pudding_2021,Beauty Bakerie,51879385d71be87a689cc09e,InstaBake Aqua Glass Foundation,United States,30,30,70.58823529411765
+pudding_2021,KVD Vegan Beauty,cfe2e9068e59ffae029cfca6,True Portrait Medium Coverage Shake Foundation,United States,40,40,70.58823529411765
+pudding_2021,Makeup Revolution,14fe1772cec8800b1426d2ef,Conceal & Define Full Coverage Foundation,United States,42,42,70.7843137254902
+pudding_2018,Fenty,62d08357d36eedbd15e51a3c,PRO FILT'R,United States,40,40,71.1764705882353
+pudding_2021,Anastasia Beverly Hills,c6fdb738a45b41d9e0b70ad1,Luminous Foundation,United States,50,50,71.37254901960783
+pudding_2018,L'Oréal,312439015acf50d503629cf6,Infalliable,United States,22,22,72.15686274509804
+pudding_2021,Morphe,8c789f5928d5dd82582650ee,Fluidity Full-Coverage Foundation,United States,60,60,72.54901960784312
+pudding_2018,Maybelline,69ce2e45e84fe0c3d16c524c,Fit Me,United States,40,40,73.13725490196079
+pudding_2021,Maybelline,813abdebc13c257798c79b4c,Fit Me Dewy + Smooth Foundation,United States,24,24,74.11764705882354
+pudding_2021,Dose Of Colors,0da7518d6638297deb289a53,Meet Your Hue Foundation,United States,42,42,74.90196078431373
+pudding_2021,Milani,15c32cd17a2eb3841a66e20f,Screen Queen Foundation,United States,45,45,75.09803921568627
+pudding_2021,Lancôme,0c94523cc626bf8395aa16b6,Teint Idole Ultra Wear 24H Long Wear Foundation,United States,50,50,75.29411764705881
+pudding_2021,L'Oréal,c88fec03d5c94ed0b17c60b8,Infallible Pro-Matte Liquid Longwear Foundation,United States,22,22,75.88235294117648
+pudding_2021,Catrice,17f3be6d78f2389795a95e21,HD Liquid Coverage Foundation,United States,26,26,76.078431372549
+pudding_2021,beautyblender,9f46329bc2529cd2fa7dedbb,Bounce™ Liquid Whip Long Wear Foundation,United States,40,40,78.82352941176471
+pudding_2018,Lancôme,e5c911bb29dd4f14d0b876c3,Teint Idole,United States,40,40,79.80392156862744

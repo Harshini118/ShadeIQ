@@ -1,0 +1,28 @@
+{
+  "download_button_tested": true,
+  "rows": 3,
+  "total_observations": 183,
+  "checks": [
+    {
+      "brand": "MAC",
+      "product": "Studio Fix Fluid SPF 15 Foundation",
+      "shades": 63,
+      "lightness_span": 63.529411764705884,
+      "passed": true
+    },
+    {
+      "brand": "Morphe",
+      "product": "Fluidity Full-Coverage Foundation",
+      "shades": 60,
+      "lightness_span": 72.54901960784312,
+      "passed": true
+    },
+    {
+      "brand": "SEPHORA COLLECTION",
+      "product": "10 Hour Wear Perfection Foundation",
+      "shades": 60,
+      "lightness_span": 55.68627450980392,
+      "passed": true
+    }
+  ]
+}

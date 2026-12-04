@@ -1,0 +1,4 @@
+source_id,collection_year,brand_id,brand,product_id,product,market,shades,valid_swatches,minimum_lightness,maximum_lightness,represented_bins,lightness_span,category_coverage,balance
+pudding_2021,2021,86b1d982e71e2584f9e1326c,MAC,f22f9823395ff3c42d94e05b,Studio Fix Fluid SPF 15 Foundation,United States,63,63,27.058823529411768,90.58823529411765,4,63.529411764705884,80.0,46.82539682539682
+pudding_2021,2021,740103e0434832bc995f7a5b,Morphe,8c789f5928d5dd82582650ee,Fluidity Full-Coverage Foundation,United States,60,60,19.411764705882355,91.96078431372548,5,72.54901960784312,100.0,62.5
+pudding_2021,2021,a843f680dfce5319fe4c7086,SEPHORA COLLECTION,4b17dd19c21af6fc7508848d,10 Hour Wear Perfection Foundation,United States,60,60,30.784313725490197,86.47058823529412,4,55.68627450980392,80.0,37.5
