@@ -143,7 +143,9 @@ For independent verification, calculate the five-shade fixture on paper, execute
 
 ## GitHub and optional Streamlit Community Cloud
 
-The project folder is a local Git repository. The ZIP archive omits Git metadata and caches; if starting from the ZIP, run `git init -b main` first. It has no remote and has not been published. Review it, create an empty repository in your own GitHub account, and push it using your normal Git identity/credentials. Do not commit .venv or secrets. An included GitHub Actions workflow rebuilds and tests on pushes/PRs; **remote CI has not been run in this session**.
+The project is published publicly at [Harshini118/ShadeIQ](https://github.com/Harshini118/ShadeIQ) on the `main` branch. The repository includes the implementation, datasets and attribution, screenshots, tests, and [final project audit](FINAL_PROJECT_AUDIT.md). The audit records the project state before publication and retains its original findings and limitations. The ZIP archive is an earlier snapshot and omits Git metadata and this later audit.
+
+The included [GitHub Actions workflow](https://github.com/Harshini118/ShadeIQ/actions) rebuilds and tests on pushes/PRs. Check its current run for remote validation results; the local 57-test and 4,696-check evidence above does not by itself establish a passing remote run.
 
 After review and push, use Streamlit Community Cloud’s Create app flow, select the repository/branch and `app.py`, choose Python 3.12 in Advanced settings, then deploy. If ShadeIQ is nested inside another repository, the entrypoint is `ShadeIQ/app.py` and requirements.txt must remain beside it. Bundled raw/processed data and reports are included, so the app does not need a secret or runtime download. Official [deployment instructions](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) describe repository, entrypoint and Python-version settings. No cloud deployment or Linux/cloud compatibility result is claimed here; inspect remote build logs and rerun the checks there.
 
@@ -153,6 +155,7 @@ After review and push, use Streamlit Community Cloud’s Create app flow, select
 - [Interview guide: fundamentals, 45 Q&A, walkthroughs and demo script](INTERVIEW_GUIDE.md)
 - [45 hands-on exercises, active recall and a three-day schedule](PRACTICE_EXERCISES.md)
 - [Separate answers and explanations](SOLUTIONS.md)
+- [Final project audit](FINAL_PROJECT_AUDIT.md)
 - [AI development and verification log](AI_DEVELOPMENT_LOG.md)
 - [Resume claims supported by this implementation](RESUME_BULLETS.md)
 - [Complete file inventory](FILE_INVENTORY.md)
